@@ -1,2 +1,36 @@
-# unscripted-clinician-posts
-Instagram post repository
+# The Unscripted Clinician — Instagram posts
+
+Image hosting and production files for Dr. Nirdosh Rassani's daily Instagram posts (@nirdosh_odhano).
+Slides are served to Instagram from `raw.githubusercontent.com`, so this repository must stay **public**.
+
+## Layout
+
+- `posts/YYYY-MM-DD/` — one folder per post day
+  - `spec.json` — slide HTML fragments + caption (the source)
+  - `slide-NN.jpg` — rendered 1080×1350 JPEGs (what Instagram receives)
+  - `caption.txt` — the caption
+  - `HOLD` — if this file exists, the 5 pm run does **not** publish
+  - `PUBLISHED` — written after publishing (contains the Instagram media id)
+- `tools/build.py` — renders a spec into slides: `python3 tools/build.py posts/<day>/spec.json posts/<day>`
+- `tools/fonts/` — brand fonts (SIL Open Font License, via Fontsource)
+- `topics.md` — log of every topic posted, so nothing repeats
+
+## Brand
+
+- Logo: "un/ SCRIPTED clinician" (SCRIPTED struck through by a flatline with one beat)
+- Colours: Ink #0B0E14 · Signal #FF6A3D · Monitor #7FE3D4 · Paper #EDEFF3
+- Type: Permanent Marker (headings, numbers, quotes) · Gochi Hand (body) · JetBrains Mono (logo)
+- Watermark on every slide: "© Dr. Nirdosh Rassani" (footer + vertical edge) — built into `build.py`
+
+## Content rules
+
+- Audience: medical students, EM and critical care fellows
+- Formats rotate: Mon/Thu **Myth-busting** · Tue/Fri **Pearl** · Wed/Sat **Hack** · Sun **Pitfall**
+- 6–8 slides: cover (kicker = format · topic) → content → "The unscripted take" (critical appraisal / caveats, incl. LMIC realities) → verdict/bottom line with full reference + "For education only, not individual medical advice. Follow your local protocols."
+- Every number and claim checked against PubMed (or a guideline) before publishing; cite DOI
+- British spelling; no patient-identifiable information; no individual medical advice
+- Caption ≤ 2,200 chars: hook line, 3–5 key points, critical note, CTA (save/share), reference, disclaimer, 10–15 hashtags ending with #TheUnscriptedClinician
+
+## Spec slide classes (see build.py)
+
+`kicker`, `h1`, `h2`, `p`, `ul/li`, `.o` (orange), `.m` (mint), `.w` (white emphasis), `.card`, `.big`, `.small`, `.quote`
