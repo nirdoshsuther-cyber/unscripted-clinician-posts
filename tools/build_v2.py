@@ -83,12 +83,12 @@ li:before{{content:'';position:absolute;left:0;top:22px;width:30px;height:4px;bo
 .cta{{background:{CORAL};color:#fff;border-radius:28px;padding:40px 44px}}
 .cta p{{color:#fff!important}}
 .foot{{position:absolute;left:84px;right:84px;bottom:56px;display:flex;align-items:center;gap:18px}}
-.ava{{width:72px;height:72px;border-radius:50%;background:{NAVY} url({HEADSHOT}) center/cover;border:3px solid {CORAL}}}
+.ava{{width:88px;height:88px;flex:none;border-radius:50%;background:{NAVY} url({HEADSHOT}) center/cover;border:3px solid {CORAL};box-shadow:0 0 0 5px rgba(217,71,47,.12)}}
 .nm{{display:flex;flex-direction:column;gap:2px}}
 .nm b{{font-family:'IT';font-weight:600;font-size:26px}}
 .nm span{{font-size:19px;letter-spacing:.04em}}
 .light .nm span{{color:#6B7380}} .dark .nm span{{color:#9AA5B3}}
-.logo{{margin-left:auto;font-family:'JB';font-weight:700;font-size:22px;display:flex;align-items:baseline;gap:8px}}
+.logo{{margin-left:auto;font-family:'JB';font-weight:700;font-size:22px;display:flex;align-items:baseline;gap:14px}}
 .logo .u{{color:{CORAL}}} .logo .x{{position:relative}} .logo .x:after{{content:'';position:absolute;left:-2px;right:-2px;top:52%;height:3px;background:{CORAL}}}
 .logo .c{{font-family:'IN';font-weight:500;font-size:15px;letter-spacing:.38em;text-transform:uppercase;opacity:.7}}
 .pg{{margin-left:26px;font-family:'JB';font-size:20px;opacity:.55}}

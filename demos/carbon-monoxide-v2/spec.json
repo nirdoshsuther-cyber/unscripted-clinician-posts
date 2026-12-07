@@ -1,8 +1,8 @@
 {
  "slides": [
   {
-   "theme": "cover",
-   "html": "<p class='kicker'>Toxicology \u00b7 Quetta winter</p>\n<h1>Family of five.<br>Headache, vomiting.<br><span class='hl'>Gas heater on<br>all night.</span></h1>\n<div style='position:absolute;left:0;bottom:-120px;width:350px'>\n<p style='font-family:IT;font-weight:800;font-size:46px;line-height:1.1;color:#fff;margin-bottom:22px'>Everyone's SpO2 is 98%.</p>\n<p style='font-size:30px;line-height:1.35;margin-bottom:60px'>What do you do first? <span class='hl' style='font-weight:600'>Swipe&nbsp;\u2192</span></p>\n<p style='font-family:IT;font-weight:600;font-size:26px;color:#fff'>Dr. Nirdosh Rassani</p>\n<p style='font-size:19px;letter-spacing:.04em;color:#9AA5B3'>Emergency Medicine Consultant</p>\n<p style='font-family:JB;font-weight:700;font-size:20px;margin-top:14px'><span class='hl'>un/</span><span style='text-decoration:line-through;text-decoration-color:#FF6B4F;text-decoration-thickness:3px'>SCRIPTED</span> <span style='font-family:IN;font-size:14px;letter-spacing:.38em;opacity:.7'>CLINICIAN</span></p></div>"
+   "theme": "dark",
+   "html": "<p class='kicker'>Toxicology \u00b7 Quetta winter</p>\n<h1 style='font-size:90px;line-height:1.02'>Family of five.<br>Headache, vomiting.<br><span class='hl'>Gas heater on<br>all night.</span></h1>\n<p style='font-size:42px;margin-top:10px'>Everyone's SpO2 is 98%.<br><span class='b'>What do you do first?</span></p>\n<p class='hl' style='font-size:34px;font-weight:600;margin-top:40px'>Swipe&nbsp;\u2192</p>"
   },
   {
    "theme": "light",

@@ -41,5 +41,5 @@ Slides are served to Instagram from `raw.githubusercontent.com`, so this reposit
 - Colours: Navy #0D1B2A · Paper #F4F1EA · Coral #D9472F (#FF6B4F on navy) · Teal #0E8F80 (#4FD8C4 on navy)
 - Type: Inter Tight ExtraBold (headings) · Inter (body) · JetBrains Mono (labels, logo) · Fraunces Italic (quotes); fonts in `tools/fonts/v2` (SIL Open Font License)
 - Photos: `assets/portrait.jpg` (studio portrait, used whole), `assets/headshot.jpg`
-- Cover layouts: `cover-photo` (full-bleed portrait) or `cover-split` (navy text panel + portrait panel)
+- Chosen look: photo only as the round headshot in every footer (cover uses the `dark` theme). `cover-photo` and `cover-split` layouts remain available
 - Demo: `demos/carbon-monoxide-v2/`
