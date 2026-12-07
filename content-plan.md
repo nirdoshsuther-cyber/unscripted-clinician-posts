@@ -1,0 +1,50 @@
+# Content plan (from 8 Dec 2026)
+
+Full plan with the data behind it: https://claude.ai/artifact/V578BB1dU5M1rhkgTmF66P
+
+## Engagement rules (every post)
+
+1. Dr. Rassani's round headshot + name in the footer of every slide (built into `tools/build_v2.py`).
+2. Slide 1 = a bedside scene in 12 words or fewer, big plain type. The trial or guideline goes on slide 2 or later, never on the cover.
+3. A Pakistan / Quetta angle wherever it fits (kit not available, winter heaters, organophosphates, no ICU bed).
+4. One comment question answerable in one word or letter (A/B/C, YES/NO, VL or DL). On the cover or slide 2, and again on the last slide and in the caption.
+5. A DM keyword where there is a useful giveaway ("DM me CO for the one-page checklist"), with the checklist built by `tools/build_checklist.py` into `checklists/<topic>.pdf`.
+6. A share line aimed at trainees ("Send this to your residents' group").
+7. 5–7 slides, one idea each, ≤ 25 words per slide.
+8. Caption: hook (1–2 lines) → 2–3 lines of point → comment question → DM keyword line → share line → reference(s) → "For education only, not medical advice." → 5–7 specific hashtags ending #TheUnscriptedClinician.
+9. No feed post within 18 hours of another feed post on the account.
+
+## Weekly rhythm
+
+| Day | Pillar | Format |
+|---|---|---|
+| Mon | Myth-buster with a local scene | Carousel, 6 slides |
+| Tue | Toxicology or resus checklist | Carousel, 5–6 slides (+ DM checklist) |
+| Wed | Behind the scenes at AIMS ED | His own photos (ask him); fallback: short text carousel reflection |
+| Thu | Case quiz, answer next day in Stories | Carousel, 4 slides |
+| Fri | "Reel day": he records the Reel himself; we publish a carousel version of the same idea | Carousel |
+| Sat | Career and mentorship (MRCEM, FCPS, leadership) | Carousel; he must personalise |
+| Sun | No feed post (Stories only) | HOLD |
+
+Event posters (sessions, workshops) replace that day's post.
+
+## Calendar
+
+| Date | Pillar | Hook (slide 1) | Comment question | DM keyword |
+|---|---|---|---|---|
+| Tue 8 Dec | Toxicology | Family of five. Headache, vomiting. Gas heater on all night. (CO) | Seen a CO case this winter? YES/NO | CO (done) |
+| Wed 9 Dec | Behind the scenes | Night-shift team at AIMS ED | One thing every ED in Pakistan needs? One word | – |
+| Thu 10 Dec | Case quiz | ECG with peaked T waves. "Potassium 7.4. First drug?" | A, B, C or D | – |
+| Fri 11 Dec | Reel day | The airway mistake I see residents make most | VL or DL first in your ED? | AIRWAY |
+| Sat 12 Dec | Career | MRCEM: 5 things I'd tell my younger self | Which part are you preparing for? | MRCEM |
+| Sun 13 Dec | Stories only | – | – | – |
+| Mon 14 Dec | Myth-buster | MYTH: Tie a tourniquet first for a snake bite. | What do patients arrive with tied on? | SNAKE |
+| Tue 15 Dec | Toxicology | Pinpoint pupils, drooling, HR 48. How much atropine? (organophosphates) | How many OP cases a month in your ED? | ATROPINE |
+| Wed 16 Dec | Behind the scenes | Photos from the 7 Dec "Unwell Child" session, crediting Dr. Ayesha Nauman | Which topic should we teach next? | – |
+| Thu 17 Dec | Case quiz | RTA, BP 80/50, FAST positive. Where next? | A, B, C or D | – |
+| Fri 18 Dec | Reel day | The first 10 minutes before the resus team arrives (RESUS READY teaser) | Which city for RESUS READY? | RESUS |
+| Sat 19 Dec | Career | Building 4 clinical registries in Quetta: what I learned | What data does your ED wish it had? | – |
+| Sun 20 Dec | Stories only | – | – | – |
+| Mon 21 Dec | Myth-buster | MYTH: In resus, children are just small adults. | One sign in a child you never ignore? | – |
+
+After 21 Dec: keep the weekly rhythm, pick new topics not in `topics.md`.

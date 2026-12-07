@@ -1,0 +1,29 @@
+{
+ "slides": [
+  {
+   "theme": "dark",
+   "html": "<p class='kicker'>Toxicology \u00b7 Quetta winter</p>\n<h1 style='font-size:90px;line-height:1.02'>Family of five.<br>Headache, vomiting.<br><span class='hl'>Gas heater on<br>all night.</span></h1>\n<p style='font-size:42px;margin-top:10px'>Everyone's SpO2 is 98%.<br><span class='b'>What do you do first?</span></p>\n<p class='hl' style='font-size:34px;font-weight:600;margin-top:40px'>Swipe&nbsp;\u2192</p>"
+  },
+  {
+   "theme": "light",
+   "html": "<p class='kicker'>Your call</p><h2>SpO2 98%.<br>Safe to send home?</h2>\n<div class='opts'><div class='card opt'><span class='l'>A</span>Yes, they're saturating fine</div>\n<div class='card opt'><span class='l'>B</span>100% oxygen now, then a CO level</div>\n<div class='card opt'><span class='l'>C</span>Paracetamol, antiemetic, observe</div></div>\n<p class='small' style='margin-top:36px'>Comment <b class='b'>A, B or C</b> before you swipe.</p>"
+  },
+  {
+   "theme": "light",
+   "html": "<p class='kicker'>Why the probe lies</p><h2>Your pulse oximeter <span class='hl'>can't see CO.</span></h2><ul><li>A standard probe reads CO-bound haemoglobin as if it carried oxygen. <span class='b'>A normal SpO2 does not rule CO out.</span></li><li>Cherry-red skin is rare. Don't wait for it.</li><li>The real clue: <span class='b'>several people from one room</span>, worse at night, better outside.</li></ul>"
+  },
+  {
+   "theme": "light",
+   "html": "<p class='kicker'>What to do</p><h2>The answer is <span class='hl'>B.</span></h2><ul><li><span class='b'>100% oxygen by non-rebreather now.</span> Don't wait for the result.</li><li>Send a CO level on a co-oximeter blood gas. Venous is fine.</li><li>ECG in moderate and severe cases: the heart is often hit too.</li><li>Ask who else slept in that room, and bring them in.</li></ul>"
+  },
+  {
+   "theme": "light",
+   "html": "<p class='kicker'>The unscripted take</p><h2>No co-oximeter?<br><span class='hl'>Treat on suspicion.</span></h2><ul><li>Many EDs in Pakistan can't measure CO, and hyperbaric chambers are rare. Start <span class='b'>100% oxygen</span> anyway.</li><li><span class='b'>15 to 40%</span> of survivors have lasting memory or mood problems. Arrange follow-up.</li><li>Before discharge: <span class='b'>never sleep with a gas heater on</span>, and keep a window open.</li></ul>"
+  },
+  {
+   "theme": "dark",
+   "html": "<p class='kicker'>Bottom line</p><h2>Whole household with a headache in winter?<br><span class='hl'>CO until proven otherwise.</span></h2>\n<div class='cta'><p style='font-family:IT;font-weight:800;font-size:46px;line-height:1.15'>Seen a CO case this winter?<br>Comment YES or NO.</p>\n<p style='font-size:30px;margin-top:16px;opacity:.95'>DM me <b>CO</b> for the one-page checklist. Save this for your next night shift.</p></div>\n<p class='small' style='margin-top:34px;font-size:22px'>Rose JJ, et al. Am J Respir Crit Care Med 2017;195:596-606. doi:10.1164/rccm.201606-1275CI \u00b7 Hampson NB, et al. Am J Respir Crit Care Med 2012;186:1095-101. doi:10.1164/rccm.201207-1284CI<br>For education only, not individual medical advice. Follow your local protocols.</p>"
+  }
+ ],
+ "caption": "Family of five. Headache, vomiting. Gas heater on all night. Everyone's SpO2 is 98%.\n\nWould you send them home? \ud83d\udd25\n\nA normal pulse oximeter reading does not rule out carbon monoxide poisoning. The probe can't tell CO-bound haemoglobin from oxygen-bound haemoglobin. Every Quetta winter, gas heaters in closed rooms bring whole families to our EDs.\n\n\u25b8 Start 100% oxygen straight away\n\u25b8 Send a CO level on a co-oximeter blood gas if you have one, and treat on suspicion if you don't\n\u25b8 Find everyone else who slept in that room\n\nSeen a CO case this winter? Comment YES or NO \ud83d\udc47\n\nDM me CO and I'll send you the one-page checklist.\nSend this to your residents' group before tonight's shift.\n\nRef: Rose JJ, et al. Am J Respir Crit Care Med 2017. doi:10.1164/rccm.201606-1275CI\nHampson NB, et al. Am J Respir Crit Care Med 2012. doi:10.1164/rccm.201207-1284CI\n\nFor education only, not medical advice.\n\n#EmergencyMedicine #Toxicology #CarbonMonoxide #Quetta #FOAMed #MedEd #TheUnscriptedClinician"
+}

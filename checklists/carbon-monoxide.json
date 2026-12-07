@@ -1,0 +1,54 @@
+{
+ "kicker": "ED checklist \u00b7 Toxicology",
+ "title": "Carbon monoxide poisoning: <span>think of it, treat it, prevent it</span>",
+ "sections": [
+  {
+   "h": "Suspect it when",
+   "items": [
+    "<b>Several people</b> from the same room or house are unwell",
+    "Headache, dizziness, nausea or vomiting, confusion",
+    "Worse at night or indoors, <b>better outside</b>",
+    "A gas heater, generator or coal fire was burning in a closed room",
+    "<b>A normal SpO2 does not rule it out.</b> Cherry-red skin is rare"
+   ]
+  },
+  {
+   "h": "Do now",
+   "items": [
+    "<b>100% oxygen</b> by non-rebreather. Don't wait for the result",
+    "CO level on a <b>co-oximeter blood gas</b> if available. Venous is fine",
+    "ECG in moderate and severe cases",
+    "Ask who else was in the room, and bring them in",
+    "Fire victims: think of smoke inhalation and other toxins too"
+   ]
+  },
+  {
+   "h": "Escalate early",
+   "items": [
+    "Loss of consciousness, confusion or other neurological signs",
+    "Chest pain, ECG changes or arrhythmia",
+    "Pregnancy",
+    "Discuss with your senior and poisons advice. Hyperbaric oxygen only where available"
+   ]
+  },
+  {
+   "h": "No co-oximeter?",
+   "items": [
+    "<b>Treat on suspicion</b> with 100% oxygen",
+    "Keep oxygen going until symptoms settle, then observe",
+    "Document the exposure history clearly"
+   ]
+  },
+  {
+   "h": "Before discharge",
+   "items": [
+    "<b>Never sleep with a gas heater on.</b> Keep a window open",
+    "Get the heater, chimney or flue checked before using it again",
+    "Warn about memory or mood problems in the weeks ahead (15 to 40% of survivors have lasting problems), and arrange follow-up",
+    "Make sure the rest of the household has been seen"
+   ],
+   "wide": true
+  }
+ ],
+ "refs": "Rose JJ, Wang L, Xu Q, et al. Carbon monoxide poisoning: pathogenesis, management, and future directions of therapy. Am J Respir Crit Care Med 2017;195(5):596-606. doi:10.1164/rccm.201606-1275CI<br>Hampson NB, Piantadosi CA, Thom SR, Weaver LK. Practice recommendations in the diagnosis, management, and prevention of carbon monoxide poisoning. Am J Respir Crit Care Med 2012;186(11):1095-101. doi:10.1164/rccm.201207-1284CI<br>For education only, not individual medical advice. Follow your local protocols."
+}
