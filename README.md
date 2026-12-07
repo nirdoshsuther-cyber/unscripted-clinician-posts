@@ -34,3 +34,11 @@ Slides are served to Instagram from `raw.githubusercontent.com`, so this reposit
 ## Spec slide classes (see build.py)
 
 `kicker`, `h1`, `h2`, `p`, `ul/li`, `.o` (orange), `.m` (mint), `.w` (white emphasis), `.card`, `.big`, `.small`, `.quote`
+
+## v2 theme (draft, awaiting approval)
+
+- `tools/build_v2.py` — new look: navy cover with Dr. Rassani's cut-out portrait, warm paper teaching slides, navy call-to-action slide; round headshot + name on every slide
+- Colours: Navy #0D1B2A · Paper #F4F1EA · Coral #D9472F (#FF6B4F on navy) · Teal #0E8F80 (#4FD8C4 on navy)
+- Type: Inter Tight ExtraBold (headings) · Inter (body) · JetBrains Mono (labels, logo) · Fraunces Italic (quotes); fonts in `tools/fonts/v2` (SIL Open Font License)
+- Photos: `assets/portrait-cutout.png`, `assets/headshot.png`
+- Demo: `demos/carbon-monoxide-v2/`

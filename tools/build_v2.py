@@ -1,0 +1,136 @@
+"""Render an Instagram carousel (1080x1350 JPEGs) in The Unscripted Clinician v2 theme.
+Usage: python3 tools/build_v2.py <spec.json> <outdir>
+
+spec.json: {"slides": [ {"theme": "cover"|"dark"|"light", "html": "..."} | "<html, light>" ], "caption": "..."}
+- "cover": navy slide with Dr. Rassani's cut-out portrait bottom right (put the hook in the html)
+- "dark":  navy slide (use for the final call-to-action)
+- "light": warm paper slide (use for the teaching slides)
+Every slide gets the footer: round headshot, name, logo, page counter.
+
+Classes: kicker, h1, h2, p, ul/li, .hl (coral), .tl (teal), .b (bold ink), .card, .opt (answer option with
+<span class='l'>A</span>), .q (Fraunces italic quote), .small, .cta (coral call-to-action box).
+"""
+import json, sys, pathlib, base64, glob
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+F = ROOT / "tools" / "fonts"
+
+
+def b64(p):
+    return base64.b64encode(pathlib.Path(p).read_bytes()).decode()
+
+
+FONT_CSS = "".join(
+    f"@font-face{{font-family:'{fam}';src:url(data:font/woff2;base64,{b64(F / path)});font-weight:{w};font-style:{st}}}"
+    for fam, path, w, st in [
+        ("IT", "v2/inter-tight-latin-600-normal.woff2", 600, "normal"),
+        ("IT", "v2/inter-tight-latin-800-normal.woff2", 800, "normal"),
+        ("IN", "v2/inter-latin-400-normal.woff2", 400, "normal"),
+        ("IN", "v2/inter-latin-500-normal.woff2", 500, "normal"),
+        ("IN", "v2/inter-latin-600-normal.woff2", 600, "normal"),
+        ("FR", "v2/fraunces-latin-500-italic.woff2", 500, "italic"),
+        ("JB", "fontsource-jetbrains-mono-5.3.1/package/files/jetbrains-mono-latin-500-normal.woff2", 500, "normal"),
+        ("JB", "fontsource-jetbrains-mono-5.3.1/package/files/jetbrains-mono-latin-700-normal.woff2", 700, "normal"),
+    ]
+)
+
+PORTRAIT = "data:image/png;base64," + b64(ROOT / "assets" / "portrait-cutout.png")
+HEADSHOT = "data:image/png;base64," + b64(ROOT / "assets" / "headshot.png")
+
+# Palette
+NAVY, NAVY2, PAPER, INK, BODY, CORAL, CORAL_L, TEAL, TEAL_L, LINE = (
+    "#0D1B2A", "#14263A", "#F4F1EA", "#0D1B2A", "#334152", "#D9472F", "#FF6B4F", "#0E8F80", "#4FD8C4", "#E0DACE")
+
+CSS = f"""
+*{{box-sizing:border-box}}
+body{{margin:0;width:1080px;height:1350px;overflow:hidden;font-family:'IN',sans-serif;-webkit-font-smoothing:antialiased}}
+.s{{position:relative;width:1080px;height:1350px;overflow:hidden}}
+.light{{background:{PAPER};color:{INK}}}
+.dark,.cover{{background:radial-gradient(1200px 900px at 85% 100%,{NAVY2} 0%,{NAVY} 60%);color:#F6F4EF}}
+.in{{position:absolute;left:84px;right:84px;top:96px;bottom:190px;display:flex;flex-direction:column;justify-content:center}}
+.cover .in{{justify-content:flex-start;top:110px}}
+.kicker{{font-family:'JB';font-weight:700;font-size:24px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 34px;display:flex;align-items:center;gap:16px}}
+.kicker:before{{content:'';width:14px;height:14px;border-radius:50%;background:{CORAL}}}
+.light .kicker{{color:{TEAL}}} .dark .kicker,.cover .kicker{{color:{TEAL_L}}}
+h1{{font-family:'IT';font-weight:800;font-size:92px;line-height:1.02;letter-spacing:-.025em;margin:0 0 34px}}
+h2{{font-family:'IT';font-weight:800;font-size:70px;line-height:1.06;letter-spacing:-.02em;margin:0 0 44px}}
+p,li{{font-size:40px;line-height:1.4;margin:0}}
+.light p,.light li{{color:{BODY}}} .dark p,.dark li,.cover p{{color:#C7CED8}}
+.hl{{color:{CORAL}}} .dark .hl,.cover .hl{{color:{CORAL_L}}}
+.tl{{color:{TEAL}}} .dark .tl{{color:{TEAL_L}}}
+.b{{font-weight:600;color:{INK}}} .dark .b,.cover .b{{color:#fff}}
+ul{{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:34px}}
+li{{position:relative;padding-left:58px}}
+li:before{{content:'';position:absolute;left:0;top:22px;width:30px;height:4px;border-radius:2px;background:{CORAL}}}
+.card{{background:#fff;border:2px solid {LINE};border-radius:28px;padding:34px 40px}}
+.dark .card,.cover .card{{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)}}
+.opts{{display:flex;flex-direction:column;gap:22px}}
+.opt{{display:flex;align-items:center;gap:28px;font-family:'IN';font-weight:500;font-size:40px;color:{INK}}}
+.opt .l{{flex:none;width:72px;height:72px;border-radius:50%;background:{NAVY};color:#fff;font-family:'IT';font-weight:800;font-size:38px;display:flex;align-items:center;justify-content:center}}
+.q{{font-family:'FR';font-style:italic;font-weight:500;font-size:46px;line-height:1.3}}
+.small{{font-size:26px;line-height:1.45}} .light .small{{color:#6B7380}} .dark .small{{color:#8F9AA8}}
+.cta{{background:{CORAL};color:#fff;border-radius:28px;padding:40px 44px}}
+.cta p{{color:#fff!important}}
+.portrait{{position:absolute;right:-40px;bottom:0;width:640px}}
+.ring{{position:absolute;right:-130px;bottom:-110px;width:700px;height:700px;border-radius:50%;background:{CORAL}}}
+.foot{{position:absolute;left:84px;right:84px;bottom:56px;display:flex;align-items:center;gap:18px}}
+.ava{{width:72px;height:72px;border-radius:50%;background:{NAVY} url({HEADSHOT}) center/cover;border:3px solid {CORAL}}}
+.nm{{display:flex;flex-direction:column;gap:2px}}
+.nm b{{font-family:'IT';font-weight:600;font-size:26px}}
+.nm span{{font-size:19px;letter-spacing:.04em}}
+.light .nm span{{color:#6B7380}} .dark .nm span,.cover .nm span{{color:#9AA5B3}}
+.logo{{margin-left:auto;font-family:'JB';font-weight:700;font-size:22px;display:flex;align-items:baseline;gap:8px}}
+.logo .u{{color:{CORAL}}} .logo .x{{position:relative}} .logo .x:after{{content:'';position:absolute;left:-2px;right:-2px;top:52%;height:3px;background:{CORAL}}}
+.logo .c{{font-family:'IN';font-weight:500;font-size:15px;letter-spacing:.38em;text-transform:uppercase;opacity:.7}}
+.pg{{margin-left:26px;font-family:'JB';font-size:20px;opacity:.55}}
+.ecg{{position:absolute;left:0;right:0;bottom:150px}}
+"""
+
+
+def ecg(theme):
+    base = "#DDD6C8" if theme == "light" else "rgba(255,255,255,.14)"
+    return (f"<svg class='ecg' width='1080' height='60' viewBox='0 0 1080 60' fill='none'>"
+            f"<path d='M0 30 H780' stroke='{base}' stroke-width='3'/>"
+            f"<path d='M780 30 L796 30 L808 8 L822 52 L834 18 L844 30' stroke='{CORAL}' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/>"
+            f"<path d='M844 30 H1080' stroke='{base}' stroke-width='3'/></svg>")
+
+
+def page(slide, i, n):
+    if isinstance(slide, str):
+        slide = {"theme": "light", "html": slide}
+    t = slide.get("theme", "light")
+    extra = f"<div class='ring'></div><img class='portrait' src='{PORTRAIT}'>" if t == "cover" else ""
+    foot = (f"<div class='foot'><div class='ava'></div><div class='nm'><b>Dr. Nirdosh Rassani</b><span>Emergency Medicine Consultant</span></div>"
+            f"<div class='logo'><span class='u'>un/</span><span class='x'>SCRIPTED</span><span class='c'>clinician</span></div>"
+            f"<span class='pg'>{i:02d}/{n:02d}</span></div>")
+    if t == "cover":
+        foot = ""  # portrait carries the cover; name sits in the html
+    return (f"<!doctype html><html><head><meta charset='utf-8'><style>{FONT_CSS}{CSS}</style></head><body>"
+            f"<div class='s {t}'>{extra}<div class='in'>{slide['html']}</div>{'' if t == 'cover' else ecg(t)}{foot}</div></body></html>")
+
+
+def main():
+    from playwright.sync_api import sync_playwright
+    from PIL import Image
+    spec = json.loads(pathlib.Path(sys.argv[1]).read_text())
+    out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
+    slides = spec["slides"]; n = len(slides)
+    exe = glob.glob("/opt/pw-browsers/chromium-*/chrome-linux64/chrome")
+    with sync_playwright() as p:
+        b = p.chromium.launch(**({"executable_path": exe[0]} if exe else {}))
+        pg = b.new_page(viewport={"width": 1080, "height": 1350})
+        for i, s in enumerate(slides, 1):
+            pg.set_content(page(s, i, n), wait_until="load")
+            pg.evaluate("document.fonts.ready")
+            pg.wait_for_timeout(250)
+            png = out / f"slide-{i:02d}.png"
+            pg.screenshot(path=str(png))
+            Image.open(png).convert("RGB").save(out / f"slide-{i:02d}.jpg", quality=92)
+            png.unlink()
+        b.close()
+    (out / "caption.txt").write_text(spec["caption"])
+    print(f"rendered {n} slides to {out}")
+
+
+if __name__ == "__main__":
+    main()
