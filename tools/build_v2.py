@@ -1,8 +1,9 @@
 """Render an Instagram carousel (1080x1350 JPEGs) in The Unscripted Clinician v2 theme.
 Usage: python3 tools/build_v2.py <spec.json> <outdir>
 
-spec.json: {"slides": [ {"theme": "cover"|"dark"|"light", "html": "..."} | "<html, light>" ], "caption": "..."}
-- "cover": navy slide with Dr. Rassani's cut-out portrait bottom right (put the hook in the html)
+spec.json: {"slides": [ {"theme": "cover-photo"|"cover-split"|"dark"|"light", "html": "..."} | "<html, light>" ], "caption": "..."}
+- "cover-photo": full-bleed studio portrait, navy fade at the bottom where the hook sits
+- "cover-split": hook on a navy panel left, portrait panel right
 - "dark":  navy slide (use for the final call-to-action)
 - "light": warm paper slide (use for the teaching slides)
 Every slide gets the footer: round headshot, name, logo, page counter.
@@ -34,8 +35,8 @@ FONT_CSS = "".join(
     ]
 )
 
-PORTRAIT = "data:image/png;base64," + b64(ROOT / "assets" / "portrait-cutout.png")
-HEADSHOT = "data:image/png;base64," + b64(ROOT / "assets" / "headshot.png")
+PORTRAIT = "data:image/jpeg;base64," + b64(ROOT / "assets" / "portrait.jpg")
+HEADSHOT = "data:image/jpeg;base64," + b64(ROOT / "assets" / "headshot.jpg")
 
 # Palette
 NAVY, NAVY2, PAPER, INK, BODY, CORAL, CORAL_L, TEAL, TEAL_L, LINE = (
@@ -46,24 +47,34 @@ CSS = f"""
 body{{margin:0;width:1080px;height:1350px;overflow:hidden;font-family:'IN',sans-serif;-webkit-font-smoothing:antialiased}}
 .s{{position:relative;width:1080px;height:1350px;overflow:hidden}}
 .light{{background:{PAPER};color:{INK}}}
-.dark,.cover{{background:radial-gradient(1200px 900px at 85% 100%,{NAVY2} 0%,{NAVY} 60%);color:#F6F4EF}}
+.dark,.cover-photo,.cover-split{{background:radial-gradient(1200px 900px at 85% 100%,{NAVY2} 0%,{NAVY} 60%);color:#F6F4EF}}
+.cover-photo{{background:linear-gradient(180deg,rgba(13,27,42,0) 42%,rgba(13,27,42,.8) 58%,{NAVY} 72%),url({PORTRAIT}) center top/1080px auto no-repeat,{NAVY}}}
+.cover-photo .in{{top:84px;bottom:84px;justify-content:flex-end}}
+.cover-split .pic{{position:absolute;right:0;top:0;width:500px;height:1350px;background:url({PORTRAIT}) -300px 0/auto 1350px no-repeat}}
+.cover-split .pic:after{{content:'';position:absolute;left:0;top:0;bottom:0;width:10px;background:{CORAL}}}
+.cover-split .in{{left:72px;right:560px;top:96px;bottom:84px;justify-content:space-between}}
+.cover-split h1{{font-size:74px}}
+.pill{{display:inline-flex;align-self:flex-start;background:{NAVY};color:{TEAL_L};font-family:'JB';font-weight:700;font-size:22px;letter-spacing:.18em;text-transform:uppercase;padding:14px 22px;border-radius:40px;gap:14px;align-items:center}}
+.pill:before{{content:'';width:12px;height:12px;border-radius:50%;background:{CORAL}}}
+.sig{{display:flex;flex-direction:column;gap:4px}}
+.sig b{{font-family:'IT';font-weight:600;font-size:28px;color:#fff}}
+.sig span{{font-size:20px;letter-spacing:.04em;color:#9AA5B3}}
 .in{{position:absolute;left:84px;right:84px;top:96px;bottom:190px;display:flex;flex-direction:column;justify-content:center}}
-.cover .in{{justify-content:flex-start;top:110px}}
 .kicker{{font-family:'JB';font-weight:700;font-size:24px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 34px;display:flex;align-items:center;gap:16px}}
 .kicker:before{{content:'';width:14px;height:14px;border-radius:50%;background:{CORAL}}}
-.light .kicker{{color:{TEAL}}} .dark .kicker,.cover .kicker{{color:{TEAL_L}}}
+.light .kicker{{color:{TEAL}}} .dark .kicker,.cover-photo .kicker,.cover-split .kicker{{color:{TEAL_L}}}
 h1{{font-family:'IT';font-weight:800;font-size:92px;line-height:1.02;letter-spacing:-.025em;margin:0 0 34px}}
 h2{{font-family:'IT';font-weight:800;font-size:70px;line-height:1.06;letter-spacing:-.02em;margin:0 0 44px}}
 p,li{{font-size:40px;line-height:1.4;margin:0}}
-.light p,.light li{{color:{BODY}}} .dark p,.dark li,.cover p{{color:#C7CED8}}
-.hl{{color:{CORAL}}} .dark .hl,.cover .hl{{color:{CORAL_L}}}
+.light p,.light li{{color:{BODY}}} .dark p,.dark li,.cover-photo p,.cover-split p{{color:#C7CED8}}
+.hl{{color:{CORAL}}} .dark .hl,.cover-photo .hl,.cover-split .hl{{color:{CORAL_L}}}
 .tl{{color:{TEAL}}} .dark .tl{{color:{TEAL_L}}}
-.b{{font-weight:600;color:{INK}}} .dark .b,.cover .b{{color:#fff}}
+.b{{font-weight:600;color:{INK}}} .dark .b,.cover-photo .b,.cover-split .b{{color:#fff}}
 ul{{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:34px}}
 li{{position:relative;padding-left:58px}}
 li:before{{content:'';position:absolute;left:0;top:22px;width:30px;height:4px;border-radius:2px;background:{CORAL}}}
 .card{{background:#fff;border:2px solid {LINE};border-radius:28px;padding:34px 40px}}
-.dark .card,.cover .card{{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)}}
+.dark .card{{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12)}}
 .opts{{display:flex;flex-direction:column;gap:22px}}
 .opt{{display:flex;align-items:center;gap:28px;font-family:'IN';font-weight:500;font-size:40px;color:{INK}}}
 .opt .l{{flex:none;width:72px;height:72px;border-radius:50%;background:{NAVY};color:#fff;font-family:'IT';font-weight:800;font-size:38px;display:flex;align-items:center;justify-content:center}}
@@ -71,14 +82,12 @@ li:before{{content:'';position:absolute;left:0;top:22px;width:30px;height:4px;bo
 .small{{font-size:26px;line-height:1.45}} .light .small{{color:#6B7380}} .dark .small{{color:#8F9AA8}}
 .cta{{background:{CORAL};color:#fff;border-radius:28px;padding:40px 44px}}
 .cta p{{color:#fff!important}}
-.portrait{{position:absolute;right:-40px;bottom:0;width:640px}}
-.ring{{position:absolute;right:-130px;bottom:-110px;width:700px;height:700px;border-radius:50%;background:{CORAL}}}
 .foot{{position:absolute;left:84px;right:84px;bottom:56px;display:flex;align-items:center;gap:18px}}
 .ava{{width:72px;height:72px;border-radius:50%;background:{NAVY} url({HEADSHOT}) center/cover;border:3px solid {CORAL}}}
 .nm{{display:flex;flex-direction:column;gap:2px}}
 .nm b{{font-family:'IT';font-weight:600;font-size:26px}}
 .nm span{{font-size:19px;letter-spacing:.04em}}
-.light .nm span{{color:#6B7380}} .dark .nm span,.cover .nm span{{color:#9AA5B3}}
+.light .nm span{{color:#6B7380}} .dark .nm span{{color:#9AA5B3}}
 .logo{{margin-left:auto;font-family:'JB';font-weight:700;font-size:22px;display:flex;align-items:baseline;gap:8px}}
 .logo .u{{color:{CORAL}}} .logo .x{{position:relative}} .logo .x:after{{content:'';position:absolute;left:-2px;right:-2px;top:52%;height:3px;background:{CORAL}}}
 .logo .c{{font-family:'IN';font-weight:500;font-size:15px;letter-spacing:.38em;text-transform:uppercase;opacity:.7}}
@@ -99,14 +108,15 @@ def page(slide, i, n):
     if isinstance(slide, str):
         slide = {"theme": "light", "html": slide}
     t = slide.get("theme", "light")
-    extra = f"<div class='ring'></div><img class='portrait' src='{PORTRAIT}'>" if t == "cover" else ""
+    cover = t.startswith("cover")
+    extra = "<div class='pic'></div>" if t == "cover-split" else ""
     foot = (f"<div class='foot'><div class='ava'></div><div class='nm'><b>Dr. Nirdosh Rassani</b><span>Emergency Medicine Consultant</span></div>"
             f"<div class='logo'><span class='u'>un/</span><span class='x'>SCRIPTED</span><span class='c'>clinician</span></div>"
             f"<span class='pg'>{i:02d}/{n:02d}</span></div>")
-    if t == "cover":
-        foot = ""  # portrait carries the cover; name sits in the html
+    if cover:
+        foot = ""  # the portrait carries the cover; name sits in the html
     return (f"<!doctype html><html><head><meta charset='utf-8'><style>{FONT_CSS}{CSS}</style></head><body>"
-            f"<div class='s {t}'>{extra}<div class='in'>{slide['html']}</div>{'' if t == 'cover' else ecg(t)}{foot}</div></body></html>")
+            f"<div class='s {t}'>{extra}<div class='in'>{slide['html']}</div>{'' if cover else ecg(t)}{foot}</div></body></html>")
 
 
 def main():

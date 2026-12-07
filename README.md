@@ -37,8 +37,9 @@ Slides are served to Instagram from `raw.githubusercontent.com`, so this reposit
 
 ## v2 theme (draft, awaiting approval)
 
-- `tools/build_v2.py` — new look: navy cover with Dr. Rassani's cut-out portrait, warm paper teaching slides, navy call-to-action slide; round headshot + name on every slide
+- `tools/build_v2.py` — new look: cover built on Dr. Rassani's studio portrait, warm paper teaching slides, navy call-to-action slide; round headshot + name on every slide
 - Colours: Navy #0D1B2A · Paper #F4F1EA · Coral #D9472F (#FF6B4F on navy) · Teal #0E8F80 (#4FD8C4 on navy)
 - Type: Inter Tight ExtraBold (headings) · Inter (body) · JetBrains Mono (labels, logo) · Fraunces Italic (quotes); fonts in `tools/fonts/v2` (SIL Open Font License)
-- Photos: `assets/portrait-cutout.png`, `assets/headshot.png`
+- Photos: `assets/portrait.jpg` (studio portrait, used whole), `assets/headshot.jpg`
+- Cover layouts: `cover-photo` (full-bleed portrait) or `cover-split` (navy text panel + portrait panel)
 - Demo: `demos/carbon-monoxide-v2/`
