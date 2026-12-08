@@ -1,6 +1,8 @@
 # The Unscripted Clinician — Instagram posts
 
 Image hosting and production files for Dr. Nirdosh Rassani's daily Instagram posts (@nirdosh_odhano).
+
+**Daily rhythm (Asia/Karachi):** the post is built and sent to him for review at **8:53 pm the evening before**; it publishes automatically at **11:00 am** the next morning unless `posts/<day>/HOLD` exists.
 Slides are served to Instagram from `raw.githubusercontent.com`, so this repository must stay **public**.
 
 ## Layout
@@ -9,14 +11,14 @@ Slides are served to Instagram from `raw.githubusercontent.com`, so this reposit
   - `spec.json` — slide HTML fragments + caption (the source)
   - `slide-NN.jpg` — rendered 1080×1350 JPEGs (what Instagram receives)
   - `caption.txt` — the caption
-  - `HOLD` — if this file exists, the 5 pm run does **not** publish
+  - `HOLD` — if this file exists, the 11 am run does **not** publish
   - `PUBLISHED` — written after publishing (contains the Instagram media id)
 - `tools/build_v2.py` — **current builder** (v2 theme): `python3 tools/build_v2.py posts/<day>/spec.json posts/<day>`
 - `tools/build.py` — old v1 builder (dark, handwritten fonts); no longer used for new posts
 - `tools/build_checklist.py` — one-page A4 checklist PDF for DM giveaways: `python3 tools/build_checklist.py checklists/<topic>.json checklists/<topic>.pdf`
 - `checklists/` — DM-keyword checklist PDFs
 - `content-plan.md` — engagement rules, weekly rhythm and topic calendar (**follow it**)
-- `tools/fonts/` — brand fonts (SIL Open Font License, via Fontsource)
+- `tools/fonts/` — brand fonts (SIL Open Font License, via Fontsource). Slides are set in Permanent Marker; the un/SCRIPTED clinician lockup keeps JetBrains Mono + Inter. Every slide carries a `© <year> Dr. Nirdosh Rassani · @nirdosh_odhano` line.
 - `topics.md` — log of every topic posted, so nothing repeats
 
 ## Brand (v1, retired 8 Dec 2026; see v2 theme below)
