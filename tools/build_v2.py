@@ -38,6 +38,9 @@ FONT_CSS = "".join(
 PORTRAIT = "data:image/jpeg;base64," + b64(ROOT / "assets" / "portrait.jpg")
 HEADSHOT = "data:image/jpeg;base64," + b64(ROOT / "assets" / "headshot.jpg")
 
+# Copyright line printed on every slide
+COPYRIGHT = f"\u00a9 {__import__('datetime').date.today().year} Dr. Nirdosh Rassani \u00b7 @nirdosh_odhano"
+
 # Palette
 NAVY, NAVY2, PAPER, INK, BODY, CORAL, CORAL_L, TEAL, TEAL_L, LINE = (
     "#0D1B2A", "#14263A", "#F4F1EA", "#0D1B2A", "#334152", "#D9472F", "#FF6B4F", "#0E8F80", "#4FD8C4", "#E0DACE")
@@ -93,6 +96,9 @@ li:before{{content:'';position:absolute;left:0;top:22px;width:30px;height:4px;bo
 .logo .c{{font-family:'IN';font-weight:500;font-size:15px;letter-spacing:.38em;text-transform:uppercase;opacity:.7}}
 .pg{{margin-left:26px;font-family:'JB';font-size:20px;opacity:.55}}
 .ecg{{position:absolute;left:0;right:0;bottom:150px}}
+.cr{{position:absolute;left:84px;right:84px;bottom:18px;display:flex;justify-content:flex-end;font-family:'JB';font-weight:500;font-size:16px;letter-spacing:.07em}}
+.light .cr{{color:#9AA1AC}} .dark .cr,.cover-photo .cr,.cover-split .cr{{color:rgba(255,255,255,.38)}}
+
 """
 
 
@@ -115,8 +121,9 @@ def page(slide, i, n):
             f"<span class='pg'>{i:02d}/{n:02d}</span></div>")
     if cover:
         foot = ""  # the portrait carries the cover; name sits in the html
+    cr = f"<div class='cr'>{COPYRIGHT}</div>"
     return (f"<!doctype html><html><head><meta charset='utf-8'><style>{FONT_CSS}{CSS}</style></head><body>"
-            f"<div class='s {t}'>{extra}<div class='in'>{slide['html']}</div>{'' if cover else ecg(t)}{foot}</div></body></html>")
+            f"<div class='s {t}'>{extra}<div class='in'>{slide['html']}</div>{'' if cover else ecg(t)}{foot}{cr}</div></body></html>")
 
 
 def main():

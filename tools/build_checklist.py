@@ -4,7 +4,7 @@ checklist.json: {"kicker": "...", "title": "...", "sections": [{"h": "...", "ite
 """
 import json, sys, glob, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from build_v2 import FONT_CSS, HEADSHOT, NAVY, PAPER, CORAL, TEAL, BODY, LINE
+from build_v2 import FONT_CSS, HEADSHOT, NAVY, PAPER, CORAL, TEAL, BODY, LINE, COPYRIGHT
 
 def html(c):
     secs = "".join(f"<div class='sec{" wide" if s.get("wide") else ""}'><h3>{s['h']}</h3><ul>{''.join(f'<li>{i}</li>' for i in s['items'])}</ul></div>" for s in c["sections"])
@@ -29,10 +29,12 @@ b{{color:{NAVY};font-weight:600}}
 .nm b{{display:block;font-family:'IT';font-size:10pt}} .nm span{{font-size:8pt;color:#6B7380}}
 .logo{{margin-left:auto;font-family:'JB';font-weight:700;font-size:9pt}} .logo .u{{color:{CORAL}}} .logo .x{{text-decoration:line-through;text-decoration-color:{CORAL};text-decoration-thickness:2px}}
 .logo .c{{font-family:'IN';font-size:7pt;letter-spacing:.35em;margin-left:2mm;opacity:.7}}
+.cr{{position:absolute;left:16mm;right:16mm;bottom:3.5mm;text-align:right;font-family:'JB';font-size:7pt;letter-spacing:.06em;color:#9AA1AC}}
 </style></head><body><div class='top'><div class='k'>{c['kicker']}</div><h1>{c['title']}</h1></div>
 <div class='body'>{secs}</div><div class='refs'>{c['refs']}</div>
 <div class='foot'><div class='ava'></div><div class='nm'><b>Dr. Nirdosh Rassani</b><span>Emergency Medicine Consultant · @nirdosh_odhano</span></div>
-<div class='logo'><span class='u'>un/</span><span class='x'>SCRIPTED</span><span class='c'>CLINICIAN</span></div></div></body></html>"""
+<div class='logo'><span class='u'>un/</span><span class='x'>SCRIPTED</span><span class='c'>CLINICIAN</span></div></div>
+<div class='cr'>{COPYRIGHT}</div></body></html>"""
 
 def main():
     from playwright.sync_api import sync_playwright
