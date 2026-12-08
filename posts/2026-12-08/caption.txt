@@ -1,26 +1,26 @@
 Family of five. Headache, vomiting. Gas heater on all night. Everyone's SpO2 is 98%.
 
-The number is lying. Here's the chemistry. 🔥
+The number is lying. Here's the chemistry 🔥
 
-CO poisons on three levels. Only the first is haemoglobin.
+CO poisons on three levels.
 
-▸ THE BLOOD. Affinity ~200x that of oxygen, and ~90% of absorbed CO binds there. The curve also shifts, so bound oxygen unloads less easily: capacity and delivery both fall while PaO2 stays normal.
+▸ THE BLOOD. Affinity ~200x that of oxygen, and ~90% of absorbed CO binds there. The curve also shifts, so bound oxygen unloads less easily. Capacity and delivery both fall; PaO2 stays normal.
 
-▸ THE MITOCHONDRIA. CO binds heme a3 of cytochrome c oxidase (complex IV) and myoglobin, with 60x oxygen's affinity for cardiac myoglobin. Oxidative phosphorylation stalls; free radicals follow. This is why severity does not track COHb.
+▸ THE MITOCHONDRIA. CO binds heme a3 of cytochrome c oxidase (complex IV) and myoglobin, with 60x oxygen's affinity for cardiac myoglobin. Oxidative phosphorylation stalls; free radicals follow. Severity never tracked COHb.
 
-▸ THE MONITOR. A two-wavelength oximeter reads carboxyhaemoglobin as oxyhaemoglobin and reports the sum. Only co-oximetry can tell them apart.
+▸ THE MONITOR. A two-wavelength oximeter reads carboxyhaemoglobin as oxyhaemoglobin and reports the sum. Only co-oximetry tells them apart.
 
 PEARLS
-▸ 100% oxygen by tight non-rebreather, 10-15 L/min; half-life falls from ~5 h on room air to 74 ± 25 min. Continue until symptoms clear and COHb <5% (<2% with cardiac or pulmonary disease).
-▸ ECG and troponin in everyone: myocardial injury hits 37% of moderate to severe cases and doubles long-term mortality.
-▸ Chamber for any loss of consciousness, COHb >25% (>20% with ischaemic heart disease, >15% in children and pregnancy), ischaemia on ECG, or symptoms after 4 h of oxygen. Treat within 6 h.
-▸ In pregnancy fetal COHb runs higher and clears ~5x slower. Treat her longer.
+▸ 100% oxygen by tight non-rebreather, 10-15 L/min: half-life falls from ~5 h on room air to 74 ± 25 min. Continue until symptoms clear and COHb <5% (<2% with cardiac or lung disease).
+▸ ECG and troponin in everyone: myocardial injury hits 37% of moderate to severe cases, doubling long-term mortality.
+▸ Hyperbaric for any loss of consciousness, COHb >25% (>20% in ischaemic heart disease, >15% in children and pregnancy), ischaemia on ECG, or symptoms after 4 h. Treat within 6 h.
+▸ Pregnancy: fetal COHb clears ~5x slower; treat her longer.
 
 PITFALLS
-▸ Cherry-red skin is a post-mortem sign; ~30% are first called flu or gastroenteritis.
+▸ Cherry-red skin is a post-mortem sign; ~30% are first called flu.
 ▸ Oxygen en route lowers COHb before you measure it.
 ▸ Don't correct the lactic acidosis unless pH <7.15; it helps oxygen unload.
-▸ ST elevation here is CO injury, not thrombus. Don't thrombolyse.
+▸ ST elevation is CO injury, not thrombus. Don't thrombolyse.
 ▸ From a fire? Cyanide was found in half of survivors tested.
 
 Most of our EDs have no co-oximeter and no chamber. Oxygen is free; suspicion is the diagnosis.
@@ -30,8 +30,8 @@ Seen a CO case this winter? Comment YES or NO 👇
 DM me CO for the one-page checklist.
 Send this to your residents' group.
 
-All six refs in full on the last slide. Core: Rose 2017 doi:10.1164/rccm.201606-1275CI · Weaver 2002 doi:10.1056/NEJMoa013121
+Full references on the last slide.
 
 For education only, not individual medical advice.
 
-#EmergencyMedicine #Toxicology #CarbonMonoxide #Quetta #FOAMed #TheUnscriptedClinician
+#EmergencyMedicine #EmergencyPhysician #EmergencyRoom #Toxicology #CarbonMonoxide #COPoisoning #PulseOximetry #CriticalCare #ResusEducation #FOAMed #MedEd #MedicalEducation #MedStudent #DoctorsOfInstagram #PatientSafety #WinterSafety #Quetta #Balochistan #Pakistan #TheUnscriptedClinician
