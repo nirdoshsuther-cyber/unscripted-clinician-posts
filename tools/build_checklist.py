@@ -15,7 +15,7 @@ body{{margin:0;width:210mm;height:297mm;background:{PAPER};font-family:'IN';colo
 .k{{font-family:'JB';font-weight:700;font-size:9pt;letter-spacing:.18em;text-transform:uppercase;color:#4FD8C4}}
 h1{{font-family:'IT';font-weight:800;font-size:22pt;line-height:1.05;letter-spacing:-.02em;margin:3mm 0 0}}
 h1 span{{color:#FF6B4F}}
-.body{{padding:7mm 16mm 0;display:grid;grid-template-columns:1fr 1fr;gap:4mm 6mm}}
+.body{{padding:5mm 16mm 0;display:grid;grid-template-columns:1fr 1fr;gap:3mm 6mm}}
 .sec.wide ul{{columns:2;column-gap:7mm}} .sec.wide li{{break-inside:avoid}}
 .sec{{background:#fff;border:1px solid {LINE};border-radius:4mm;padding:4mm 5mm}}
 .sec.wide{{grid-column:1/3}}
@@ -23,7 +23,7 @@ h3{{font-family:'IT';font-weight:800;font-size:13pt;margin:0 0 3mm;color:{CORAL}
 ul{{margin:0;padding:0;list-style:none}} li{{font-size:9.5pt;line-height:1.38;color:{BODY};padding:0.9mm 0 0.9mm 7mm;position:relative}}
 li:before{{content:'';position:absolute;left:0;top:2.7mm;width:3.5mm;height:3.5mm;border:1.5px solid {TEAL};border-radius:1mm}}
 b{{color:{NAVY};font-weight:600}}
-.refs{{padding:4mm 16mm 0;font-size:7.5pt;line-height:1.45;color:#6B7380}}
+.refs{{padding:3mm 16mm 0;font-size:6.6pt;line-height:1.3;color:#6B7380}}
 .foot{{position:absolute;left:16mm;right:16mm;bottom:8mm;display:flex;align-items:center;gap:3mm;border-top:1px solid {LINE};padding-top:4mm}}
 .ava{{width:12mm;height:12mm;border-radius:50%;background:url({HEADSHOT}) center/cover;border:2px solid {CORAL}}}
 .nm b{{display:block;font-family:'IT';font-size:10pt}} .nm span{{font-size:8pt;color:#6B7380}}

@@ -21,17 +21,16 @@ def b64(p):
     return base64.b64encode(pathlib.Path(p).read_bytes()).decode()
 
 
+PM = "permanent-marker/permanent-marker-latin-400-normal.woff2"
+
+# Every family maps to Permanent Marker (one weight only; bold/italic collapse).
 FONT_CSS = "".join(
-    f"@font-face{{font-family:'{fam}';src:url(data:font/woff2;base64,{b64(F / path)});font-weight:{w};font-style:{st}}}"
-    for fam, path, w, st in [
-        ("IT", "v2/inter-tight-latin-600-normal.woff2", 600, "normal"),
-        ("IT", "v2/inter-tight-latin-800-normal.woff2", 800, "normal"),
-        ("IN", "v2/inter-latin-400-normal.woff2", 400, "normal"),
-        ("IN", "v2/inter-latin-500-normal.woff2", 500, "normal"),
-        ("IN", "v2/inter-latin-600-normal.woff2", 600, "normal"),
-        ("FR", "v2/fraunces-latin-500-italic.woff2", 500, "italic"),
-        ("JB", "fontsource-jetbrains-mono-5.3.1/package/files/jetbrains-mono-latin-500-normal.woff2", 500, "normal"),
-        ("JB", "fontsource-jetbrains-mono-5.3.1/package/files/jetbrains-mono-latin-700-normal.woff2", 700, "normal"),
+    f"@font-face{{font-family:'{fam}';src:url(data:font/woff2;base64,{b64(F / PM)});font-weight:{w};font-style:{st}}}"
+    for fam, w, st in [
+        ("IT", 600, "normal"), ("IT", 800, "normal"),
+        ("IN", 400, "normal"), ("IN", 500, "normal"), ("IN", 600, "normal"),
+        ("FR", 500, "italic"),
+        ("JB", 500, "normal"), ("JB", 700, "normal"),
     ]
 )
 
