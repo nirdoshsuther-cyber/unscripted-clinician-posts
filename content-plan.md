@@ -10,8 +10,11 @@ Full plan with the data behind it: https://claude.ai/artifact/V578BB1dU5M1rhkgTm
 4. One comment question answerable in one word or letter (A/B/C, YES/NO, VL or DL). On the cover or slide 2, and again on the last slide and in the caption.
 5. A DM keyword where there is a useful giveaway ("DM me CO for the one-page checklist"), with the checklist built by `tools/build_checklist.py` into `checklists/<topic>.pdf`.
 6. A share line aimed at trainees ("Send this to your residents' group").
-7. 5–7 slides, one idea each, ≤ 25 words per slide.
-8. Caption: hook (1–2 lines) → 2–3 lines of point → comment question → DM keyword line → share line → reference(s) → "For education only, not medical advice." → 5–7 specific hashtags ending #TheUnscriptedClinician.
+7. 5–7 slides, one idea each, ≤ 25 words per slide. A clinical pillar (Mon, Tue, Thu, Fri) may run to 10 when the mechanism earns it: lead with the pathophysiology, then a "pearls" slide and a "pitfalls" slide before the bottom line (see `posts/2026-12-08`).
+8. Caption: hook (1–2 lines) → 2–3 lines of point → comment question → DM keyword line → share line → reference(s) → "For education only, not individual medical advice." → 15–25 hashtags ending #TheUnscriptedClinician.
+   - Layer the hashtags rather than stacking the biggest ones: specialty (#EmergencyMedicine, #EmergencyPhysician), topic (#Toxicology, #CarbonMonoxide), education and audience (#FOAMed, #MedEd, #MedStudent, #DoctorsOfInstagram), and local (#Quetta, #Balochistan, #Pakistan).
+   - Keep the words people search — the drug, the condition, the device — in the opening lines, because Instagram indexes caption text, not only tags.
+   - The caption ceiling is 2,200 characters and clinical content outranks hashtags: when it is tight, shorten the references in the caption (full citations stay on the last slide), never the clinical meaning.
 9. No feed post within 18 hours of another feed post on the account.
 
 ## Weekly rhythm
