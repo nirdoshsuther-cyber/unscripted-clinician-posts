@@ -1,17 +1,23 @@
-3 am at AIMS ED, Quetta. The city sleeps. The night-shift team doesn't.
+Feverish toddler. Cold hands, slow capillary refill. Blood pressure normal. No PICU within reach. Does she get a fluid bolus?
 
-Residents, nurses, ward staff, porters, guards, the lab and the pharmacy window. Every one of them is part of the resus.
+The 2026 Surviving Sepsis Campaign guidelines for children are out, and the answer depends on where you work 👇
 
-What nights teach you:
-▸ Triage is a team sport. The nurse who says "this one looks wrong" is usually right.
-▸ At handover, name the sickest patient first: what is pending, and what would make you call back.
-▸ Quetta winter nights are cold outside and full inside. The team keeps showing up anyway.
+▸ NEW DEFINITION. Phoenix criteria: sepsis = suspected infection + Phoenix score ≥2 (respiratory, cardiovascular, coagulation, neuro). Septic shock = ≥1 cardiovascular point. SIRS and "severe sepsis" are gone.
+▸ PITFALL. Phoenix identifies children at high risk of death; it is not a screening tool. Don't wait for the score to treat.
+▸ ANTIBIOTICS. Septic shock: ideally within 1 h. Sepsis without shock: rapid time-limited work-up, ideally within 3 h.
+▸ FLUIDS. With intensive care: up to 40–60 mL/kg in 10–20 mL/kg boluses over the first hour. No intensive care, not hypotensive: no bolus, maintenance fluids (the only strong, high-certainty recommendation, built on FEAST). No intensive care, hypotensive: up to 40 mL/kg. Reassess after every bolus.
+▸ ALSO NEW. Lactate at first assessment, balanced crystalloids over saline, peripheral vasoactives rather than waiting for a central line, no preference between adrenaline and noradrenaline, SpO2 88–92% after resuscitation.
 
-One thing every ED in Pakistan needs? Comment one word 👇
+THE FLAWS. 61 statements, only 5 strong; 22 questions had no answer. The 1-hour antibiotic rule is strong on very low certainty evidence, in children and adults. EMCrit's take on the adult guideline: the timing signal is in hypotension, and weak evidence makes poor performance metrics. FEAST was African children, 57% with malaria; how well it fits Quetta is uncertain.
 
-Tag someone on nights tonight.
+In a septic child, fluid is a drug. Dose it to your setting.
+
+Bolus or no bolus? Comment A, B or C 👇
+
 Send this to your residents' group.
+
+Full references on the last slide.
 
 For education only, not individual medical advice.
 
-#EmergencyMedicine #EmergencyPhysician #EmergencyDepartment #NightShift #BehindTheScenes #Teamwork #Nursing #NursesOfInstagram #Residency #MedEd #MedicalEducation #FOAMed #MedStudent #DoctorsOfInstagram #HealthcareHeroes #Quetta #Balochistan #Pakistan #TheUnscriptedClinician
+#Sepsis #PaediatricSepsis #SepticShock #SurvivingSepsis #PhoenixCriteria #FluidResuscitation #EmergencyMedicine #PaediatricEmergencyMedicine #PICU #CriticalCare #FOAMed #FOAMped #MedEd #MedStudent #DoctorsOfInstagram #Quetta #Balochistan #Pakistan #TheUnscriptedClinician
