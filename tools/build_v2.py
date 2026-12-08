@@ -22,8 +22,11 @@ def b64(p):
 
 
 PM = "permanent-marker/permanent-marker-latin-400-normal.woff2"
+JBM = "fontsource-jetbrains-mono-5.3.1/package/files/jetbrains-mono-latin-700-normal.woff2"
+INT = "v2/inter-latin-500-normal.woff2"
 
-# Every family maps to Permanent Marker (one weight only; bold/italic collapse).
+# Every family maps to Permanent Marker (one weight only; bold/italic collapse),
+# except LG/LGC, which keep the original un/SCRIPTED clinician lockup.
 FONT_CSS = "".join(
     f"@font-face{{font-family:'{fam}';src:url(data:font/woff2;base64,{b64(F / PM)});font-weight:{w};font-style:{st}}}"
     for fam, w, st in [
@@ -32,6 +35,9 @@ FONT_CSS = "".join(
         ("FR", 500, "italic"),
         ("JB", 500, "normal"), ("JB", 700, "normal"),
     ]
+) + (
+    f"@font-face{{font-family:'LG';src:url(data:font/woff2;base64,{b64(F / JBM)});font-weight:700;font-style:normal}}"
+    f"@font-face{{font-family:'LGC';src:url(data:font/woff2;base64,{b64(F / INT)});font-weight:500;font-style:normal}}"
 )
 
 PORTRAIT = "data:image/jpeg;base64," + b64(ROOT / "assets" / "portrait.jpg")
@@ -90,9 +96,9 @@ li:before{{content:'';position:absolute;left:0;top:22px;width:30px;height:4px;bo
 .nm b{{font-family:'IT';font-weight:600;font-size:26px}}
 .nm span{{font-size:19px;letter-spacing:.04em}}
 .light .nm span{{color:#6B7380}} .dark .nm span{{color:#9AA5B3}}
-.logo{{margin-left:auto;font-family:'JB';font-weight:700;font-size:22px;display:flex;align-items:baseline;gap:14px}}
+.logo{{margin-left:auto;font-family:'LG';font-weight:700;font-size:22px;display:flex;align-items:baseline;gap:14px}}
 .logo .u{{color:{CORAL}}} .logo .x{{position:relative}} .logo .x:after{{content:'';position:absolute;left:-2px;right:-2px;top:52%;height:3px;background:{CORAL}}}
-.logo .c{{font-family:'IN';font-weight:500;font-size:15px;letter-spacing:.38em;text-transform:uppercase;opacity:.7}}
+.logo .c{{font-family:'LGC';font-weight:500;font-size:15px;letter-spacing:.38em;text-transform:uppercase;opacity:.7}}
 .pg{{margin-left:26px;font-family:'JB';font-size:20px;opacity:.55}}
 .ecg{{position:absolute;left:0;right:0;bottom:150px}}
 .cr{{position:absolute;left:84px;right:84px;bottom:18px;display:flex;justify-content:flex-end;font-family:'JB';font-weight:500;font-size:16px;letter-spacing:.07em}}

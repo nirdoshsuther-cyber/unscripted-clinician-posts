@@ -27,8 +27,8 @@ b{{color:{NAVY};font-weight:600}}
 .foot{{position:absolute;left:16mm;right:16mm;bottom:8mm;display:flex;align-items:center;gap:3mm;border-top:1px solid {LINE};padding-top:4mm}}
 .ava{{width:12mm;height:12mm;border-radius:50%;background:url({HEADSHOT}) center/cover;border:2px solid {CORAL}}}
 .nm b{{display:block;font-family:'IT';font-size:10pt}} .nm span{{font-size:8pt;color:#6B7380}}
-.logo{{margin-left:auto;font-family:'JB';font-weight:700;font-size:9pt}} .logo .u{{color:{CORAL}}} .logo .x{{text-decoration:line-through;text-decoration-color:{CORAL};text-decoration-thickness:2px}}
-.logo .c{{font-family:'IN';font-size:7pt;letter-spacing:.35em;margin-left:2mm;opacity:.7}}
+.logo{{margin-left:auto;font-family:'LG';font-weight:700;font-size:9pt}} .logo .u{{color:{CORAL}}} .logo .x{{text-decoration:line-through;text-decoration-color:{CORAL};text-decoration-thickness:2px}}
+.logo .c{{font-family:'LGC';font-size:7pt;letter-spacing:.35em;margin-left:2mm;opacity:.7}}
 .cr{{position:absolute;left:16mm;right:16mm;bottom:3.5mm;text-align:right;font-family:'JB';font-size:7pt;letter-spacing:.06em;color:#9AA1AC}}
 </style></head><body><div class='top'><div class='k'>{c['kicker']}</div><h1>{c['title']}</h1></div>
 <div class='body'>{secs}</div><div class='refs'>{c['refs']}</div>
