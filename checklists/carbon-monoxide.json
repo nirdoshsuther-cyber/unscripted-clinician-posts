@@ -1,5 +1,5 @@
 {
- "kicker": "ED checklist \u00b7 Toxicology",
+ "kicker": "ED checklist · Toxicology",
  "title": "Carbon monoxide poisoning: <span>think of it, treat it, prevent it</span>",
  "sections": [
   {
@@ -8,47 +8,49 @@
     "<b>Several people</b> from the same room or house are unwell",
     "Headache, dizziness, nausea or vomiting, confusion",
     "Worse at night or indoors, <b>better outside</b>",
-    "A gas heater, generator or coal fire was burning in a closed room",
-    "<b>A normal SpO2 does not rule it out.</b> Cherry-red skin is rare"
+    "Gas heater, generator or coal fire in a closed room",
+    "<b>A normal SpO2 does not rule it out</b>"
    ]
   },
   {
    "h": "Do now",
    "items": [
-    "<b>100% oxygen</b> by non-rebreather. Don't wait for the result",
-    "CO level on a <b>co-oximeter blood gas</b> if available. Venous is fine",
-    "ECG in moderate and severe cases",
-    "Ask who else was in the room, and bring them in",
-    "Fire victims: think of smoke inhalation and other toxins too"
+    "<b>100% oxygen</b> by tight non-rebreather, 10-15 L/min. Don't wait for the result",
+    "Continue until symptoms clear and <b>COHb is under 5%</b> (under 2% with cardiac or pulmonary disease) — usually 4 to 6 hours",
+    "CO level on a <b>co-oximeter blood gas</b> if available. Venous is fine. Lactate tracks tissue hypoxia better than COHb",
+    "<b>ECG and troponin in everyone:</b> myocardial injury occurs in 37% of moderate to severe cases and doubles long-term mortality"
    ]
   },
   {
-   "h": "Escalate early",
+   "h": "Hyperbaric oxygen: thresholds",
    "items": [
-    "Loss of consciousness, confusion or other neurological signs",
-    "Chest pain, ECG changes or arrhythmia",
-    "Pregnancy",
-    "Discuss with your senior and poisons advice. Hyperbaric oxygen only where available"
+    "Any <b>loss of consciousness</b>, even transient",
+    "<b>COHb above 25%</b> — above 20% with ischaemic heart disease, above 15% in children and pregnancy",
+    "Ischaemia or arrhythmia on the ECG, or symptoms after 4 hours of oxygen",
+    "Treat <b>within 6 hours</b>: sequelae at six weeks 25% with it versus 46% without",
+    "Pregnancy: fetal COHb runs higher and clears about 5 times slower. Treat her longer"
    ]
   },
   {
-   "h": "No co-oximeter?",
+   "h": "Pitfalls",
    "items": [
-    "<b>Treat on suspicion</b> with 100% oxygen",
-    "Keep oxygen going until symptoms settle, then observe",
-    "Document the exposure history clearly"
+    "<b>Cherry-red skin is a post-mortem sign.</b> Around 30% of cases are first labelled flu or gastroenteritis",
+    "Rescued from a fire? Think of cyanide alongside CO",
+    "Oxygen en route lowers COHb before you measure it, and severity never tracked the level. <b>Treat on suspicion</b>",
+    "Don't correct the lactic acidosis unless pH is under 7.15 — it helps oxygen unload",
+    "ST elevation here is CO injury, <b>not thrombus.</b> Don't thrombolyse"
    ]
   },
   {
    "h": "Before discharge",
    "items": [
     "<b>Never sleep with a gas heater on.</b> Keep a window open",
-    "Get the heater, chimney or flue checked before using it again",
-    "Warn about memory or mood problems in the weeks ahead (15 to 40% of survivors have lasting problems), and arrange follow-up",
-    "Make sure the rest of the household has been seen"
+    "Have the heater, chimney or flue checked before use",
+    "15 to 40% have lasting memory or mood problems: warn them, arrange follow-up",
+    "<b>Bring in everyone else</b> who was in that room"
    ],
    "wide": true
   }
  ],
- "refs": "Rose JJ, Wang L, Xu Q, et al. Carbon monoxide poisoning: pathogenesis, management, and future directions of therapy. Am J Respir Crit Care Med 2017;195(5):596-606. doi:10.1164/rccm.201606-1275CI<br>Hampson NB, Piantadosi CA, Thom SR, Weaver LK. Practice recommendations in the diagnosis, management, and prevention of carbon monoxide poisoning. Am J Respir Crit Care Med 2012;186(11):1095-101. doi:10.1164/rccm.201207-1284CI<br>For education only, not individual medical advice. Follow your local protocols."
+ "refs": "Rose, AJRCCM 2017. doi:10.1164/rccm.201606-1275CI · Gozubuyuk, North Clin Istanb 2017. doi:10.14744/nci.2017.49368 · Weaver, NEJM 2002. doi:10.1056/NEJMoa013121 · Henry, JAMA 2006. doi:10.1001/jama.295.4.398<br>For education only, not individual medical advice. Follow your local protocols."
 }

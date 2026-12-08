@@ -1,29 +1,36 @@
 Family of five. Headache, vomiting. Gas heater on all night. Everyone's SpO2 is 98%.
 
-The number is lying. Here is the chemistry. 🔥
+The number is lying. Here's the chemistry. 🔥
 
-CO poisons on three levels. Only the first involves haemoglobin.
+CO poisons on three levels. Only the first is haemoglobin.
 
-▸ THE BLOOD. CO binds haemoglobin with roughly 200 times the affinity of oxygen, and about 90% of what is absorbed goes there. It also shifts the dissociation curve, so the oxygen still bound unloads less easily. Capacity and delivery both fall while PaO2 stays normal.
+▸ THE BLOOD. Affinity ~200x that of oxygen, and ~90% of absorbed CO binds there. The curve also shifts, so bound oxygen unloads less easily: capacity and delivery both fall while PaO2 stays normal.
 
-▸ THE MITOCHONDRIA. CO binds heme a3 in the active site of cytochrome c oxidase (complex IV) and myoglobin, with 60 times the affinity of oxygen for cardiac myoglobin. Oxidative phosphorylation stalls, free radicals and reoxygenation injury follow, and brain and heart are hit first. This is why severity does not track the COHb level.
+▸ THE MITOCHONDRIA. CO binds heme a3 of cytochrome c oxidase (complex IV) and myoglobin, with 60x oxygen's affinity for cardiac myoglobin. Oxidative phosphorylation stalls; free radicals follow. This is why severity does not track COHb.
 
-▸ THE MONITOR. A standard two-wavelength oximeter cannot tell carboxyhaemoglobin from oxyhaemoglobin and reports the sum. You need co-oximetry on a blood gas, venous or arterial.
+▸ THE MONITOR. A two-wavelength oximeter reads carboxyhaemoglobin as oxyhaemoglobin and reports the sum. Only co-oximetry can tell them apart.
 
-Management follows the mechanism:
-▸ 100% oxygen by tight non-rebreather now. COHb half-life falls from about 5 hours on room air to 74 ± 25 min.
-▸ ECG and troponin in everyone. Myocardial injury hits 37% of moderate to severe cases and roughly doubles long-term mortality. ST elevation here is CO injury, not thrombus.
-▸ Refer for hyperbaric oxygen if a chamber is reachable: cognitive sequelae at six weeks 25% versus 46%.
-▸ Find everyone who slept in that room. 15 to 40% carry lasting deficits, so arrange follow-up.
+PEARLS
+▸ 100% oxygen by tight non-rebreather, 10-15 L/min; half-life falls from ~5 h on room air to 74 ± 25 min. Continue until symptoms clear and COHb <5% (<2% with cardiac or pulmonary disease).
+▸ ECG and troponin in everyone: myocardial injury hits 37% of moderate to severe cases and doubles long-term mortality.
+▸ Chamber for any loss of consciousness, COHb >25% (>20% with ischaemic heart disease, >15% in children and pregnancy), ischaemia on ECG, or symptoms after 4 h of oxygen. Treat within 6 h.
+▸ In pregnancy fetal COHb runs higher and clears ~5x slower. Treat her longer.
 
-Every Quetta winter, gas heaters in closed rooms bring whole families to our EDs, and most of our departments have no co-oximeter and no chamber. Oxygen is free, and suspicion is the whole diagnosis.
+PITFALLS
+▸ Cherry-red skin is a post-mortem sign; ~30% are first called flu or gastroenteritis.
+▸ Oxygen en route lowers COHb before you measure it.
+▸ Don't correct the lactic acidosis unless pH <7.15; it helps oxygen unload.
+▸ ST elevation here is CO injury, not thrombus. Don't thrombolyse.
+▸ From a fire? Cyanide was found in half of survivors tested.
+
+Most of our EDs have no co-oximeter and no chamber. Oxygen is free; suspicion is the diagnosis.
 
 Seen a CO case this winter? Comment YES or NO 👇
 
 DM me CO for the one-page checklist.
-Send this to your residents' group before tonight's shift.
+Send this to your residents' group.
 
-Refs (full on last slide): Rose 2017 doi:10.1164/rccm.201606-1275CI · Gozubuyuk 2017 doi:10.14744/nci.2017.49368 · Weaver 2000 doi:10.1378/chest.117.3.801 · Weaver 2002 doi:10.1056/NEJMoa013121
+All six refs in full on the last slide. Core: Rose 2017 doi:10.1164/rccm.201606-1275CI · Weaver 2002 doi:10.1056/NEJMoa013121
 
 For education only, not individual medical advice.
 
