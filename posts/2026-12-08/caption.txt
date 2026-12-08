@@ -1,21 +1,30 @@
 Family of five. Headache, vomiting. Gas heater on all night. Everyone's SpO2 is 98%.
 
-Would you send them home? 🔥
+The number is lying. Here is the chemistry. 🔥
 
-A normal pulse oximeter reading does not rule out carbon monoxide poisoning. The probe can't tell CO-bound haemoglobin from oxygen-bound haemoglobin. Every Quetta winter, gas heaters in closed rooms bring whole families to our EDs.
+CO poisons on three levels. Only the first involves haemoglobin.
 
-▸ Start 100% oxygen straight away
-▸ Send a CO level on a co-oximeter blood gas if you have one, and treat on suspicion if you don't
-▸ Find everyone else who slept in that room
+▸ THE BLOOD. CO binds haemoglobin with roughly 200 times the affinity of oxygen, and about 90% of what is absorbed goes there. It also shifts the dissociation curve, so the oxygen still bound unloads less easily. Capacity and delivery both fall while PaO2 stays normal.
+
+▸ THE MITOCHONDRIA. CO binds heme a3 in the active site of cytochrome c oxidase (complex IV) and myoglobin, with 60 times the affinity of oxygen for cardiac myoglobin. Oxidative phosphorylation stalls, free radicals and reoxygenation injury follow, and brain and heart are hit first. This is why severity does not track the COHb level.
+
+▸ THE MONITOR. A standard two-wavelength oximeter cannot tell carboxyhaemoglobin from oxyhaemoglobin and reports the sum. You need co-oximetry on a blood gas, venous or arterial.
+
+Management follows the mechanism:
+▸ 100% oxygen by tight non-rebreather now. COHb half-life falls from about 5 hours on room air to 74 ± 25 min.
+▸ ECG and troponin in everyone. Myocardial injury hits 37% of moderate to severe cases and roughly doubles long-term mortality. ST elevation here is CO injury, not thrombus.
+▸ Refer for hyperbaric oxygen if a chamber is reachable: cognitive sequelae at six weeks 25% versus 46%.
+▸ Find everyone who slept in that room. 15 to 40% carry lasting deficits, so arrange follow-up.
+
+Every Quetta winter, gas heaters in closed rooms bring whole families to our EDs, and most of our departments have no co-oximeter and no chamber. Oxygen is free, and suspicion is the whole diagnosis.
 
 Seen a CO case this winter? Comment YES or NO 👇
 
-DM me CO and I'll send you the one-page checklist.
+DM me CO for the one-page checklist.
 Send this to your residents' group before tonight's shift.
 
-Ref: Rose JJ, et al. Am J Respir Crit Care Med 2017. doi:10.1164/rccm.201606-1275CI
-Hampson NB, et al. Am J Respir Crit Care Med 2012. doi:10.1164/rccm.201207-1284CI
+Refs (full on last slide): Rose 2017 doi:10.1164/rccm.201606-1275CI · Gozubuyuk 2017 doi:10.14744/nci.2017.49368 · Weaver 2000 doi:10.1378/chest.117.3.801 · Weaver 2002 doi:10.1056/NEJMoa013121
 
-For education only, not medical advice.
+For education only, not individual medical advice.
 
-#EmergencyMedicine #Toxicology #CarbonMonoxide #Quetta #FOAMed #MedEd #TheUnscriptedClinician
+#EmergencyMedicine #Toxicology #CarbonMonoxide #Quetta #FOAMed #TheUnscriptedClinician
