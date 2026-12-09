@@ -1,0 +1,24 @@
+Missed two dialysis sessions. Weak legs. Peaked T waves on the ECG. Potassium 7.4. Which drug goes in first?
+
+Hyperkalaemia in the ED: protect, shift, remove 👇
+
+▸ PROTECT. IV calcium first when the ECG shows changes: 30 mL 10% calcium gluconate over 10 min (calcium chloride 10 mL in arrest). Works within 3 min, lasts 30–60 min. It does not lower potassium.
+▸ SHIFT. 10 units soluble insulin + 25 g glucose IV: K+ down 0.65–1.0 mmol/L at 30–60 min, for about 2 h. Nebulised salbutamol 10–20 mg as an add-on, never alone.
+▸ REMOVE. A binder if you have one, and dialysis. Bicarbonate is not routine.
+▸ ECG. Only about two-thirds of severe cases show changes. A normal ECG does not rule it out.
+▸ PITFALLS. Hypoglycaemia (8–28%), rebound after 2 h. If glucose is under 7 mmol/L (126 mg/dL) before treatment, follow with 10% glucose 50 mL/h for 5 h.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+Calcium is first-line with no trial behind it: case reports only (UKKA 2023). A 2025 systematic review of 101 studies found no evidence of clinical benefit from calcium or bicarbonate, and only very low to low certainty evidence for insulin-glucose and salbutamol.
+The harm we cause is the glucose. In a prospective Indian ED study (2024), 44% became hypoglycaemic after 10 units, median onset 2 h. Lower insulin doses meant less hypoglycaemia in a 2021 meta-analysis of retrospective cohorts, but UKKA finds the benefit inconsistent.
+At the bedside: calcium for ECG changes, never as a reason to delay insulin-glucose or dialysis. Check glucose before and for 6 hours after, and write it on the chart before handover.
+
+What went in first? Comment A, B, C or D 👇
+
+Send this to your residents' group.
+
+Refs: UKKA Hyperkalaemia Guideline 2023; Jessen, Resuscitation 2025; Chaurasia, Acute Crit Care 2024; Moussavi, Pharmacotherapy 2021. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#Hyperkalaemia #Hyperkalemia #Potassium #ECG #ECGInterpretation #Dialysis #Nephrology #EmergencyMedicine #EmergencyPhysician #CriticalCare #Resus #FOAMed #MedEd #MedStudent #DoctorsOfInstagram #Quetta #Balochistan #Pakistan #TheUnscriptedClinician
