@@ -1,16 +1,20 @@
-Feverish toddler. Cold hands, slow capillary refill. Blood pressure normal. No PICU within reach. Does she get a fluid bolus?
+Feverish toddler. Cold hands, slow capillary refill. BP normal. No PICU within reach. Does she get a fluid bolus?
 
-The 2026 Surviving Sepsis Campaign guidelines for children are out, and the answer depends on where you work 👇
+The 2026 Surviving Sepsis Campaign guidelines for children, and where I disagree 👇
 
-▸ NEW DEFINITION. Phoenix criteria: sepsis = suspected infection + Phoenix score ≥2 (respiratory, cardiovascular, coagulation, neuro). Septic shock = ≥1 cardiovascular point. SIRS and "severe sepsis" are gone.
-▸ PITFALL. Phoenix identifies children at high risk of death; it is not a screening tool. Don't wait for the score to treat.
-▸ ANTIBIOTICS. Septic shock: ideally within 1 h. Sepsis without shock: rapid time-limited work-up, ideally within 3 h.
-▸ FLUIDS. With intensive care: up to 40–60 mL/kg in 10–20 mL/kg boluses over the first hour. No intensive care, not hypotensive: no bolus, maintenance fluids (the only strong, high-certainty recommendation, built on FEAST). No intensive care, hypotensive: up to 40 mL/kg. Reassess after every bolus.
-▸ ALSO NEW. Lactate at first assessment, balanced crystalloids over saline, peripheral vasoactives rather than waiting for a central line, no preference between adrenaline and noradrenaline, SpO2 88–92% after resuscitation.
+▸ DEFINITION. Phoenix: sepsis = suspected infection + Phoenix score ≥2. Septic shock = ≥1 cardiovascular point. It confirms risk of death; it is not a screening tool.
+▸ ANTIBIOTICS. Shock: ideally within 1 h. Sepsis without shock: rapid work-up, ideally within 3 h.
+▸ FLUIDS. With intensive care: up to 40–60 mL/kg in the first hour. No intensive care, not hypotensive: no bolus (the only strong, high-certainty recommendation, from FEAST). No intensive care, hypotensive: up to 40 mL/kg.
+▸ ALSO NEW. Lactate early, balanced crystalloids, peripheral vasoactives, no adrenaline vs noradrenaline preference, SpO2 88–92%.
 
-THE FLAWS. 61 statements, only 5 strong; 22 questions had no answer. The 1-hour antibiotic rule is strong on very low certainty evidence, in children and adults. EMCrit's take on the adult guideline: the timing signal is in hypotension, and weak evidence makes poor performance metrics. FEAST was African children, 57% with malaria; how well it fits Quetta is uncertain.
+THE FLAWS. 61 statements, only 5 strong. The 1-hour antibiotic rule rests on very low certainty evidence.
 
-In a septic child, fluid is a drug. Dose it to your setting.
+UNSCRIPTED CLINICIAN CRITIQUE
+Sepsis is distributive shock: vasodilation and leaky capillaries, not a dry tank. Fluid should be individualised, not dosed by protocol.
+▸ CLOVERS 2023, CLASSIC 2022, ARISE FLUIDS 2026: less fluid with earlier vasopressors was no worse, with less pulmonary oedema (0.6% vs 5.0%). All adults.
+▸ ANDROMEDA-SHOCK-2 2025: personalised, capillary-refill-guided resuscitation beat usual care.
+▸ Children: early adrenaline after 20 mL/kg was feasible in the RESPOND ED pilot. Definitive trials are awaited.
+Give fluid as a test, reassess after every bolus, stop when it stops helping.
 
 Bolus or no bolus? Comment A, B or C 👇
 
