@@ -16,6 +16,11 @@ Full plan with the data behind it: https://claude.ai/artifact/V578BB1dU5M1rhkgTm
    - Keep the words people search — the drug, the condition, the device — in the opening lines, because Instagram indexes caption text, not only tags.
    - The caption ceiling is 2,200 characters and clinical content outranks hashtags: when it is tight, shorten the references in the caption (full citations stay on the last slide), never the clinical meaning.
 9. No feed post within 18 hours of another feed post on the account.
+10. **Unscripted Clinician Critique (every clinical post, approved 9 Dec 2026).** Add 3–4 light slides headed "Unscripted Clinician critique · n/N", placed after the pearls/pitfalls (or flaws) slides and before the bottom line; a clinical post may then run to 14 slides. Model: `posts/2026-12-09`.
+   - Say where the guideline, trial or standard teaching falls short (weak certainty, wrong population, physiology it ignores, poor fit for Pakistan), then what to do at the bedside instead.
+   - It must rest on robust research, not opinion: at least 3 primary sources from the last 5 years, led by RCTs, systematic reviews/meta-analyses or major guidelines, each checked on PubMed (abstract or full text) with the exact figures quoted. Name each trial and year on the slide; full citations with DOI go on the last slide.
+   - State the limits honestly on the slides (e.g. adult-only trials, no survival benefit, pilot data). If the evidence for the critique is thin, say so rather than overstate it; if it cannot be backed, drop the claim.
+   - Add a matching "UNSCRIPTED CLINICIAN CRITIQUE" block to the caption.
 
 ## Weekly rhythm
 
