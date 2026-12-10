@@ -1,0 +1,23 @@
+BP 82/50. Sats 86%. The resident already has the laryngoscope in hand. The airway mistake I see most isn't about the tube: it's intubating before fixing the oxygen and the blood pressure.
+
+In INTUBE (2,964 critically ill patients, 29 countries), 45.2% had a major adverse event around intubation: mostly cardiovascular instability (42.6%), then severe hypoxaemia (9.3%) and cardiac arrest (3.1%). 👇
+
+▸ WHY THEY CRASH. Induction drugs blunt the sympathetic drive holding up the BP. Positive pressure cuts venous return. Apnoea starts the desaturation clock.
+▸ BEFORE THE BLADE. Oxygen: preoxygenate properly, NIV if you have it. Pressure: BP before induction, vasopressor drawn up or running if hypotensive. Plan: say plan B out loud and give everyone a job.
+▸ If the patient isn't ready, the tube can wait a few minutes.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+Our blood pressure fixes don't all work. PREPARE II (2022): a 500 mL fluid bolus didn't prevent collapse (21.0% vs 18.2%). Ketamine vs etomidate (NEJM 2026, 2,365 patients): no difference in death, but more collapse with ketamine (22.1% vs 17.0%). Have the pressor ready, and know that pressor strategies are practice more than proof.
+The strongest evidence is for oxygen. PREOXI (NEJM 2024): NIV preoxygenation halved hypoxaemia (9.1% vs 18.5%). One NIV machine in your ED? Use it before the tube, not only after.
+
+BP checked and pressor ready before induction? Comment YES or NO 👇
+
+DM me AIRWAY for the one-page "before you intubate" checklist.
+
+Send this to your residents' group.
+
+Refs: Russotto, JAMA 2021; Gibbs, NEJM 2024; Russell, JAMA 2022; Casey, NEJM 2026; Greer, Crit Care Med 2025. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#Airway #Intubation #RSI #EmergencyAirway #Resuscitation #EmergencyMedicine #EmergencyPhysician #CriticalCare #Anaesthesia #FOAMed #MedEd #MedStudent #DoctorsOfInstagram #Quetta #Balochistan #Pakistan #TheUnscriptedClinician
