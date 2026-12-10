@@ -34,7 +34,7 @@ Slides are served to Instagram from `raw.githubusercontent.com`, so this reposit
 
 - Audience: medical students, EM and critical care fellows
 - Formats rotate: Mon/Thu **Myth-busting** · Tue/Fri **Pearl** · Wed/Sat **Hack** · Sun **Pitfall**
-- 6–8 slides: cover (kicker = format · topic) → content → "The unscripted take" (critical appraisal / caveats, incl. LMIC realities) → verdict/bottom line with full reference + "For education only, not individual medical advice. Follow your local protocols."
+- 6–8 slides: cover (kicker = format · topic) → content → "The unscripted take" (critical appraisal / caveats, incl. LMIC realities, phrased generically; no Quetta/Pakistan references, see content-plan.md rule 3) → verdict/bottom line with full reference + "For education only, not individual medical advice. Follow your local protocols."
 - Every number and claim checked against PubMed (or a guideline) before publishing; cite DOI
 - British spelling; no patient-identifiable information; no individual medical advice
 - Caption ≤ 2,200 chars: hook line, 3–5 key points, critical note, CTA (save/share), reference, disclaimer, 10–15 hashtags ending with #TheUnscriptedClinician

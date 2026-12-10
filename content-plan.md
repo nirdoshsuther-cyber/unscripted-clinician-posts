@@ -6,18 +6,18 @@ Full plan with the data behind it: https://claude.ai/artifact/V578BB1dU5M1rhkgTm
 
 1. Dr. Rassani's round headshot + name in the footer of every slide (built into `tools/build_v2.py`).
 2. Slide 1 = a bedside scene in 12 words or fewer, big plain type. The trial or guideline goes on slide 2 or later, never on the cover.
-3. A Pakistan / Quetta angle wherever it fits (kit not available, winter heaters, organophosphates, no ICU bed).
+3. **Generic, not Quetta (from 10 Dec 2026).** Write for a general emergency medicine audience. No Quetta, Balochistan or Pakistan references in clinical posts. Add a low- and middle-income country (LMIC) angle wherever it changes the bedside answer (kit or drug not available, no ICU bed, lab delays, no dialysis on site), phrased generically ("in resource-limited settings", "if your ED has no NIV").
 4. One comment question answerable in one word or letter (A/B/C, YES/NO, VL or DL). On the cover or slide 2, and again on the last slide and in the caption.
 5. A DM keyword where there is a useful giveaway ("DM me CO for the one-page checklist"), with the checklist built by `tools/build_checklist.py` into `checklists/<topic>.pdf`.
 6. A share line aimed at trainees ("Send this to your residents' group").
 7. 5–7 slides, one idea each, ≤ 25 words per slide. A clinical pillar (Mon, Tue, Thu, Fri) may run to 10 when the mechanism earns it: lead with the pathophysiology, then a "pearls" slide and a "pitfalls" slide before the bottom line (see `posts/2026-12-08`).
 8. Caption: hook (1–2 lines) → 2–3 lines of point → comment question → DM keyword line → share line → reference(s) → "For education only, not individual medical advice." → 15–25 hashtags ending #TheUnscriptedClinician.
-   - Layer the hashtags rather than stacking the biggest ones: specialty (#EmergencyMedicine, #EmergencyPhysician), topic (#Toxicology, #CarbonMonoxide), education and audience (#FOAMed, #MedEd, #MedStudent, #DoctorsOfInstagram), and local (#Quetta, #Balochistan, #Pakistan).
+   - Layer the hashtags rather than stacking the biggest ones: specialty (#EmergencyMedicine, #EmergencyPhysician), topic (#Toxicology, #CarbonMonoxide), education and audience (#FOAMed, #MedEd, #MedStudent, #DoctorsOfInstagram). No location hashtags (#Quetta, #Balochistan, #Pakistan); add #GlobalHealth or #LMIC only when the post has an LMIC angle.
    - Keep the words people search — the drug, the condition, the device — in the opening lines, because Instagram indexes caption text, not only tags.
    - The caption ceiling is 2,200 characters and clinical content outranks hashtags: when it is tight, shorten the references in the caption (full citations stay on the last slide), never the clinical meaning.
 9. No feed post within 18 hours of another feed post on the account.
 10. **Unscripted Clinician Critique (every clinical post, approved 9 Dec 2026).** Add 3–4 light slides headed "Unscripted Clinician critique · n/N", placed after the pearls/pitfalls (or flaws) slides and before the bottom line; a clinical post may then run to 14 slides. Model: `posts/2026-12-09`.
-   - Say where the guideline, trial or standard teaching falls short (weak certainty, wrong population, physiology it ignores, poor fit for Pakistan), then what to do at the bedside instead.
+   - Say where the guideline, trial or standard teaching falls short (weak certainty, wrong population, physiology it ignores, poor fit for low-resource settings), then what to do at the bedside instead.
    - It must rest on robust research, not opinion: at least 3 primary sources from the last 5 years, led by RCTs, systematic reviews/meta-analyses or major guidelines, each checked on PubMed (abstract or full text) with the exact figures quoted. Name each trial and year on the slide; full citations with DOI go on the last slide.
    - State the limits honestly on the slides (e.g. adult-only trials, no survival benefit, pilot data). If the evidence for the critique is thin, say so rather than overstate it; if it cannot be backed, drop the claim.
    - Add a matching "UNSCRIPTED CLINICIAN CRITIQUE" block to the caption.
@@ -26,7 +26,7 @@ Full plan with the data behind it: https://claude.ai/artifact/V578BB1dU5M1rhkgTm
 
 | Day | Pillar | Format |
 |---|---|---|
-| Mon | Myth-buster with a local scene | Carousel, 6 slides |
+| Mon | Myth-buster with a bedside scene | Carousel, 6 slides |
 | Tue | Toxicology or resus checklist | Carousel, 5–6 slides (+ DM checklist) |
 | Wed | Behind the scenes at AIMS ED | His own photos (ask him); fallback: short text carousel reflection |
 | Thu | Case quiz, answer next day in Stories | Carousel, 4 slides |
@@ -56,3 +56,5 @@ Event posters (sessions, workshops) replace that day's post.
 | Mon 21 Dec | Myth-buster | MYTH: In resus, children are just small adults. | One sign in a child you never ignore? | – |
 
 After 21 Dec: keep the weekly rhythm, pick new topics not in `topics.md`.
+
+Calendar rows written before 10 Dec may mention Quetta: drop it from clinical posts. Career and behind-the-scenes posts about Dr. Rassani's own work (AIMS ED, his registries) may name where it happened, because that is his story.
