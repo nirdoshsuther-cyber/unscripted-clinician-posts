@@ -1,0 +1,52 @@
+{
+ "kicker": "ED checklist · Airway",
+ "title": "Before you intubate: <span>fix the patient, then the tube</span>",
+ "sections": [
+  {
+   "h": "Why this matters",
+   "items": [
+    "INTUBE (2,964 critically ill patients, 29 countries): <b>45.2%</b> had a major adverse event within 30 minutes of starting intubation",
+    "Cardiovascular instability <b>42.6%</b> · severe hypoxaemia 9.3% · <b>cardiac arrest 3.1%</b>",
+    "The danger is the physiology around the tube, not only the tube"
+   ]
+  },
+  {
+   "h": "Oxygen",
+   "items": [
+    "Preoxygenate properly before induction",
+    "<b>Non-invasive ventilation</b> if you have it: hypoxaemia 9.1% vs 18.5% with a mask (PREOXI)",
+    "No NIV? Tight-fitting mask at high flow",
+    "<b>Stop the attempt when the sats fall</b> and reoxygenate"
+   ]
+  },
+  {
+   "h": "Pressure",
+   "items": [
+    "<b>Check the BP</b> right before you push the induction drug",
+    "Hypotensive? <b>Vasopressor drawn up or running</b> before induction",
+    "A 500 mL fluid bolus alone did not prevent collapse (21.0% vs 18.2%, PREPARE II)",
+    "Ketamine is not automatically BP-safe: collapse 22.1% vs 17.0% with etomidate (NEJM 2026)",
+    "Pressor strategies are <b>practice, not proof</b>: trials are thin"
+   ]
+  },
+  {
+   "h": "Plan and people",
+   "items": [
+    "Say <b>plan B out loud</b> before you start",
+    "Name who bags, who pushes drugs, who watches the monitor and calls the attempt",
+    "Pressor, suction and plan B kit ready at the bedside",
+    "Not ready? <b>The tube can wait a few minutes</b>"
+   ]
+  },
+  {
+   "h": "Pitfalls",
+   "items": [
+    "Laryngoscope in hand while the patient is still hypoxic or hypotensive",
+    "\"Just one more look\" while the sats fall",
+    "Assuming the bolus or the drug choice has made induction safe"
+   ],
+   "wide": true
+  }
+ ],
+ "refs": "Russotto (INTUBE), JAMA 2021. doi:10.1001/jama.2021.1727 · Gibbs (PREOXI), NEJM 2024. doi:10.1056/NEJMoa2313680 · Russell (PREPARE II), JAMA 2022. doi:10.1001/jama.2022.9792 · Casey, NEJM 2026. doi:10.1056/NEJMoa2511420 · Greer, Crit Care Med 2025. doi:10.1097/CCM.0000000000006515<br>For education only, not individual medical advice. Follow your local protocols."
+}

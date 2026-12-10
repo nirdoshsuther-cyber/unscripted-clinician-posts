@@ -22,7 +22,7 @@
   },
   {
    "theme": "light",
-   "html": "<p class='kicker'>Pitfalls</p><h2>The things we think <span class='hl'>protect us.</span></h2><ul style='font-size:33px'><li><span class='b'>“I gave a fluid bolus.”</span> In a trial, it didn't prevent collapse.</li><li><span class='b'>“I used ketamine, so the BP is safe.”</span> It isn't automatically.</li><li><span class='b'>“Just one more look.”</span> Repeated attempts while the sats fall.</li><li>Evidence for all three on the next two slides.</li></ul>"
+   "html": "<p class='kicker'>Pitfalls</p><h2>The things we think <span class='hl'>protect us.</span></h2><ul style='font-size:33px'><li><span class='b'>“I gave a fluid bolus.”</span> In a trial, it didn't prevent collapse.</li><li><span class='b'>“I used ketamine, so the BP is safe.”</span> It isn't automatically.</li><li><span class='b'>“Just one more look.”</span> Repeated attempts while the sats fall.</li><li>Trial data for the first two on the next slide.</li></ul>"
   },
   {
    "theme": "light",
