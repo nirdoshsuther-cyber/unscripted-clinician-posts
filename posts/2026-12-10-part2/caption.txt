@@ -1,0 +1,22 @@
+Dialysis patient. Heart rate 38. No potassium result yet. The ECG is your only clue. How far can you trust it?
+
+Hyperkalaemia part 2: the ECG 👇
+
+▸ WHY IT CHANGES. Faster repolarisation gives tall, peaked T waves. A less negative resting membrane slows conduction: flat P waves, long PR, wide QRS, block, escape rhythms, sine wave, then VF, asystole or PEA. Patients can skip stages.
+▸ DANGER SIGNS. QRS widening, heart rate under 50 and junctional rhythm track most closely with adverse events. Median ECG-to-event time in one cohort: 47 min.
+▸ THE MISSES. Only about two-thirds with K+ ≥ 6.5 show ECG changes. Peaked T waves in 35.7% of 283 outpatients with K+ ≥ 6.5. One in four hyperkalaemic ED patients had a normal ECG.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+We teach the ECG as a test, and it is a poor one. ECG readers' sensitivity was 39–47% in 1,608 ED patients (2025). Physicians caught it in 28–36% in a prospective study (2022), and emergency physicians' consensus sensitivity was 20% in another (2023).
+The fix is a number. Blood gas potassium came about 35 minutes before the lab in a small ICU study (2025). AI-ECG ruled out well (NPV 99.8%) but had a PPV of 3% in 40,128 ED ECGs (2024). A smartphone app beat physicians, but in 125 retrospective patients, and none of this is validated in Pakistan.
+At the bedside: use the ECG to rule in and judge danger, never to rule out. Treat danger signs now. Lab hours away at night? Run the potassium on the blood gas if you have one.
+
+Normal ECG, K+ over 6.5 possible? Comment YES or NO 👇
+
+Send this to your residents' group. Missed part 1 (which drug first)? It's the post before this one.
+
+Refs: UKKA 2023; Ünlü, Eur J Intern Med 2025; Raffee, Int J Emerg Med 2022; Nakayama, Nephrology 2025; Kim, J Korean Med Sci 2023; Harmon, CJASN 2024; Lin, Am J Crit Care 2025. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#Hyperkalaemia #Hyperkalemia #ECG #ECGInterpretation #Dialysis #Nephrology #EmergencyMedicine #EmergencyPhysician #CriticalCare #FOAMed #MedEd #MedStudent #DoctorsOfInstagram #Quetta #Balochistan #Pakistan #TheUnscriptedClinician
