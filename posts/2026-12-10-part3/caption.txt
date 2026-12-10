@@ -1,0 +1,23 @@
+Potassium 6.9. Bicarbonate drawn up. Kayexalate on the trolley. Busy resus. What would you stop?
+
+Hyperkalaemia part 3: what NOT to give in the ED 👇
+
+▸ BICARBONATE. Not routine (UKKA 2023). A 2025 systematic review found no effect on potassium. Added to insulin in 106 ED patients: K+ fell 1.0 vs 0.9 mmol/L without it. Possible role in severe metabolic acidosis, still uncertain.
+▸ KAYEXALATE / CALCIUM RESONIUM. No longer routine for acute hyperkalaemia. Questionable efficacy, no role in the first-hour rescue. Sodium zirconium cyclosilicate if you have it; dialysis is the fix.
+▸ SALBUTAMOL ALONE. A grade 1A "no". It is an add-on to insulin-glucose.
+▸ OTHER TRAPS. Insulin without glucose. Furosemide as the rescue. Calcium for a normal ECG (UKKA advises against; some reviews still give it for K+ ≥ 6.5).
+▸ THE AIRWAY. Textbook: avoid succinylcholine. Rocuronium if you have it.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+Kayexalate: right "no", wrong reason. A 2021 meta-analysis (26,716 patients) found no significant rise in intestinal necrosis (OR 1.43, 95% CI 0.39–5.20); low-strength evidence. Dialysis cohorts in France (2021) and DOPPS (2023) found no excess GI events. Skip it in resus because it is unproven as a rescue, not because it is poison. If it is the only binder on the shelf, use it after shift therapy while you arrange dialysis.
+Succinylcholine: the "never" may be overstated. In 434 hyperkalaemic ED intubations (2026), 24-hour mortality was 10.0% with rocuronium vs 10.5% with succinylcholine. Retrospective, one study. Rocuronium first; if the airway can't wait and you only have succinylcholine, don't let it delay oxygenation.
+
+What would you stop? Comment A, B, C or D 👇
+
+Send this to your residents' group. Parts 1 and 2 are the posts before this.
+
+Refs: UKKA 2023 and 7 studies, full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#Hyperkalaemia #Hyperkalemia #Kayexalate #Dialysis #Nephrology #EmergencyMedicine #EmergencyPhysician #CriticalCare #FOAMed #MedEd #MedStudent #DoctorsOfInstagram #Quetta #Balochistan #Pakistan #TheUnscriptedClinician
