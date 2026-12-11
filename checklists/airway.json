@@ -1,52 +1,18 @@
 {
- "kicker": "ED checklist · Airway",
- "title": "Before you intubate: <span>fix the patient, then the tube</span>",
- "sections": [
+ "pages": [
   {
-   "h": "Why this matters",
-   "items": [
-    "INTUBE (2,964 critically ill patients, 29 countries): <b>45.2%</b> had a major adverse event within 30 minutes of starting intubation",
-    "Cardiovascular instability <b>42.6%</b> · severe hypoxaemia 9.3% · <b>cardiac arrest 3.1%</b>",
-    "The danger is the physiology around the tube, not only the tube"
-   ]
+   "kicker": "ED airway checklist",
+   "title": "Before you intubate: <span>fix the patient, then the tube</span>",
+   "sub": "Read it aloud. <b>One person reads, the team answers.</b> Not ready? The tube can wait a few minutes.",
+   "body": "<div class='grid2'><div class='card'><h3><span class='num'>1</span>Patient <small>OXYGEN · PRESSURE</small></h3><ul class='cb'><li><b>Reliable IV access</b>, running</li><li><b>Position:</b> head up, head and neck optimised</li><li><b>Preoxygenate with positive pressure:</b> NIV, CPAP mask or high-flow nasal O<sub>2</sub>. Target E<sub>T</sub>O<sub>2</sub> ≥ 0.9 if measured</li><li><b>Nasal cannula on and left on</b> during laryngoscopy (apnoeic oxygenation)</li><li><b>BP checked</b> just before induction</li><li>Hypotensive? <b>Vasopressor drawn up or running</b> before induction</li><li>Induction drug and dose chosen for the haemodynamics</li><li>Aspiration risk: NG tube aspirated if present</li></ul></div><div class='card c'><h3><span class='num'>2</span>Equipment <small>PLANS A–D AT THE BEDSIDE</small></h3><ul class='cb'><li><b>Waveform capnography</b> connected and showing a trace</li><li><b>SpO<sub>2</sub> tone audible</b></li><li>Suction on, at the head of the bed</li><li>Bag-valve-mask with PEEP valve, oral and nasal airways</li><li><b>Videolaryngoscope first</b>, direct laryngoscope as backup, two blade sizes</li><li><b>Bougie and stylet</b> ready and shaped</li><li>Tracheal tubes: chosen size and one smaller, cuffs checked</li><li><b>Second-generation SAD</b>, sized</li><li><b>eFONA kit:</b> size 10 scalpel, bougie, 6.0 cuffed tube</li><li>Drugs: induction, full-dose neuromuscular blocker, pressor, post-intubation sedation</li></ul></div><div class='card n'><h3><span class='num'>3</span>Team <small>NAME EVERY ROLE</small></h3><ul class='cb'><li><b>Airway operator</b>, <b>airway assistant</b>, <b>drugs</b></li><li>A separate person for <b>BP and pressor</b>, and one watching monitor, time and attempts</li><li>Cricoid force, if used, by a trained person</li><li><b>Who we call for help</b>, and who makes the call</li><li><b>Who does the eFONA</b> if we get there</li><li>Anyone can say <b>“stop”</b>, call the attempt or say <b>“no trace”</b></li></ul></div><div class='card a'><h3><span class='num'>4</span>Plan <small>SAY IT OUT LOUD</small></h3><ul class='cb'><li><b>A · Intubation:</b> videolaryngoscope, max <b>3 attempts + 1</b> by a more experienced operator</li><li><b>B · Second-generation SAD:</b> max <b>3 attempts</b></li><li><b>C · Facemask:</b> two-person, adjuncts, full paralysis</li><li><b>D · eFONA:</b> scalpel–bougie–tube</li><li>Cricothyroid membrane: <b>palpable?</b> Marked or found with ultrasound?</li><li>Difficulty expected at A, B, C or D? <b>Consider awake intubation</b> or the most experienced operator</li></ul></div></div><div class='stop'><div class='h'>Don't induce until…</div><ul><li>SpO<sub>2</sub> is <b>as high as you can get it</b></li><li><b>BP checked</b>, pressor ready</li><li>Plans <b>A–D said out loud</b></li><li><b>CO<sub>2</sub> trace</b> working on the monitor</li></ul></div><div class='evh'>Why each line is there<span>Critically ill adults, randomised trials unless marked</span></div><div class='ev'><div><b>45.2%</b>major adverse events around intubation, mostly collapse <i>INTUBE, observational</i></div><div><b>9.1 vs 18.5%</b>hypoxaemia with NIV vs facemask preoxygenation <i>PREOXI 2024</i></div><div><b>10.9 vs 22.8%</b>severe hypoxaemia with vs without bag-mask after induction <i>PreVent 2019</i></div><div><b>85.1 vs 70.8%</b>first-attempt success, video vs direct laryngoscopy <i>DEVICE 2023</i></div><div><b>21.0 vs 18.2%</b>collapse with vs without a 500 mL fluid bolus <i>PREPARE II 2022</i></div></div><div class='note'><b>Honest caveats.</b> Ketamine is not automatically BP-safe: collapse 22.1% vs 17.0% with etomidate (NEJM 2026), with no difference in death. Pressor strategies are practice more than proof. A checklist alone did not raise the lowest SpO<sub>2</sub> or BP in one trial (Janz 2018): it only helps if you act on what it finds. <b>Short of kit?</b> An ordinary nasal cannula still gives apnoeic oxygen. No videolaryngoscope: your best direct look with a bougie, same attempt limits.</div>",
+   "refs": "Based on the Difficult Airway Society 2025 guidelines (Ahmad, Br J Anaesth 2026. doi:10.1016/j.bja.2025.10.006), DAS/ICS critically ill adult guidelines (Higgs, Br J Anaesth 2018. doi:10.1016/j.bja.2017.10.021) and the PUMA international consensus (Chrimes, Anaesthesia 2022. doi:10.1111/anae.15817). Trials: Russotto, JAMA 2021. doi:10.1001/jama.2021.1727 · Gibbs, NEJM 2024. doi:10.1056/NEJMoa2313680 · Casey, NEJM 2019. doi:10.1056/NEJMoa1812405 · Prekker, NEJM 2023. doi:10.1056/NEJMoa2301601 · Russell, JAMA 2022. doi:10.1001/jama.2022.9792 · Casey, NEJM 2026. doi:10.1056/NEJMoa2511420 · Janz, Chest 2018. doi:10.1016/j.chest.2017.08.1163<br><b>For education only, not individual medical advice. Follow your local protocols.</b>"
   },
   {
-   "h": "Oxygen",
-   "items": [
-    "Preoxygenate properly before induction",
-    "<b>Non-invasive ventilation</b> if you have it: hypoxaemia 9.1% vs 18.5% with a mask (PREOXI)",
-    "No NIV? Tight-fitting mask at high flow",
-    "<b>Stop the attempt when the sats fall</b> and reoxygenate"
-   ]
-  },
-  {
-   "h": "Pressure",
-   "items": [
-    "<b>Check the BP</b> right before you push the induction drug",
-    "Hypotensive? <b>Vasopressor drawn up or running</b> before induction",
-    "A 500 mL fluid bolus alone did not prevent collapse (21.0% vs 18.2%, PREPARE II)",
-    "Ketamine is not automatically BP-safe: collapse 22.1% vs 17.0% with etomidate (NEJM 2026)",
-    "Pressor strategies are <b>practice, not proof</b>: trials are thin"
-   ]
-  },
-  {
-   "h": "Plan and people",
-   "items": [
-    "Say <b>plan B out loud</b> before you start",
-    "Name who bags, who pushes drugs, who watches the monitor and calls the attempt",
-    "Pressor, suction and plan B kit ready at the bedside",
-    "Not ready? <b>The tube can wait a few minutes</b>"
-   ]
-  },
-  {
-   "h": "Pitfalls",
-   "items": [
-    "Laryngoscope in hand while the patient is still hypoxic or hypotensive",
-    "\"Just one more look\" while the sats fall",
-    "Assuming the bolus or the drug choice has made induction safe"
-   ],
-   "wide": true
+   "kicker": "ED airway checklist",
+   "title": "Failed airway: <span>the plan</span>",
+   "sub": "Oxygen first, the tube second. <b>Declare every move out loud</b> and call for help early.",
+   "body": "<div class='algo'><div class='flow'><div class='step'><div class='hd'><div class='lab'>A</div><div class='ttl'>Tracheal intubation<small>Max 3 attempts + 1 by a more experienced operator</small></div></div><ul class='dot'><li><b>Videolaryngoscope</b> first; shared screen</li><li><b>Make the first attempt the best one</b></li><li>Every new attempt <b>changes something</b>: position, blade or device, bougie or stylet, suction, laryngeal manipulation, release cricoid, more paralysis, a different operator</li><li><b>Mask ventilate between attempts</b>; keep the patient asleep</li><li>Failure can be declared <b>after any attempt</b></li></ul><div class='works'><b>Tube in?</b> See it pass the cords <b>and</b> get sustained CO<sub>2</sub> on waveform capnography.</div></div><div class='arrow'><span>“Failed intubation” · call for help · eFONA kit to the bedside</span></div><div class='step b'><div class='hd'><div class='lab'>B</div><div class='ttl'>Second-generation SAD<small>Max 3 attempts; change size or device each time</small></div></div><ul class='dot'><li>Full paralysis; release cricoid force</li><li>Confirm with CO<sub>2</sub> trace and SpO<sub>2</sub></li></ul><div class='works'><b>It works?</b> <b>Stop, think, communicate.</b> Get senior input. Usually wake the patient, if that is an option. Only if the tube is essential: one look through the SAD with a flexible scope (never blind), or a controlled surgical airway.</div></div><div class='arrow'><span>“Failed SAD” · open the eFONA kit</span></div><div class='step c'><div class='hd'><div class='lab'>C</div><div class='ttl'>Final attempt: facemask<small>Last chance to oxygenate from above</small></div></div><ul class='dot'><li><b>Two people, four hands</b>; oral and nasal airways</li><li>Full paralysis, adequate depth, best position</li></ul><div class='works'><b>It works?</b> Stop, think, communicate: reverse and wake, or a controlled surgical airway.</div></div><div class='arrow'><span>Can't intubate, can't oxygenate: “This is CICO”</span></div><div class='step d'><div class='hd'><div class='lab'>D</div><div class='ttl'>Emergency front-of-neck airway<small>Scalpel – bougie – tube. Allocate roles now.</small></div></div><ol class='steps'><li><b>Full dose of neuromuscular blocker</b>; maximal neck extension</li><li>Keep oxygen going from above: SAD, mask or nasal cannula</li><li>Standing on the patient's left if right-handed: <b>vertical midline incision</b> up to 8 cm, bottom to top</li><li>Blunt finger dissection; find the cricothyroid membrane</li><li><b>Transverse stab</b> through the membrane; turn the blade 90° (sharp edge to the feet)</li><li><b>Bougie</b> along the blade into the trachea, 10–15 cm</li><li><b>Railroad a 6.0 cuffed tube</b>; inflate the cuff</li><li>Ventilate with 100% O<sub>2</sub>; <b>confirm with capnography</b>; secure</li></ol><div class='works' style='background:#FCE9E6'><b style='color:#B3261E'>Afterwards:</b> exclude a bronchial tube and pneumothorax, get a surgical review, debrief the team.</div></div></div><div class='side'><div class='card red'><h3>At any point</h3><ul class='dot'><li><b>SpO<sub>2</sub> falling?</b> Abandon the attempt and mask ventilate</li><li><b>Oxygen throughout:</b> nasal cannula during laryngoscopy, mask between attempts</li><li>Say each transition out loud; anyone can call it</li><li>Assistant tracks the number of attempts and the time</li></ul></div><div class='card n'><h3>No trace = wrong place</h3><ul class='dot'><li><b>Sustained CO<sub>2</sub>:</b> a waveform of steady or rising size over at least 7 breaths</li><li><b>No sustained trace: take the tube out</b> by default, and oxygenate with a mask or SAD</li><li>Chest rise and breath sounds <b>cannot rule out</b> an oesophageal tube</li><li>Cardiac arrest does <b>not</b> explain a flat trace</li><li>No waveform capnography? A colorimetric detector beats none, but is less accurate</li></ul></div><div class='card'><h3>Hard to oxygenate?</h3><ul class='dot'><li>Two-handed VE grip, adjuncts, jaw thrust</li><li>Rising pressures, poor seal or a fading CO<sub>2</sub> trace: <b>say it</b> and get help</li><li>Don't start high-flow nasal O<sub>2</sub> as a rescue once mask ventilation has failed</li></ul></div><div class='card c'><h3>Physiologically difficult airway</h3><ul class='dot'><li>Hypotension, hypoxaemia, acidosis: <b>fix before you induce</b></li><li>One named person runs the BP</li><li>Every extra attempt adds harm: <b>first-pass success matters most</b></li></ul></div></div></div>",
+   "refs": "Adapted from the Difficult Airway Society 2025 guidelines (Plans A–D, 3+1 attempts, eFONA technique; Ahmad, Br J Anaesth 2026. doi:10.1016/j.bja.2025.10.006), DAS/ICS critically ill adult guidelines (Higgs, Br J Anaesth 2018. doi:10.1016/j.bja.2017.10.021) and PUMA (Chrimes, Anaesthesia 2022. doi:10.1111/anae.15817).<br><b>For education only, not individual medical advice. Follow your local protocols.</b>"
   }
- ],
- "refs": "Russotto (INTUBE), JAMA 2021. doi:10.1001/jama.2021.1727 · Gibbs (PREOXI), NEJM 2024. doi:10.1056/NEJMoa2313680 · Russell (PREPARE II), JAMA 2022. doi:10.1001/jama.2022.9792 · Casey, NEJM 2026. doi:10.1056/NEJMoa2511420 · Greer, Crit Care Med 2025. doi:10.1097/CCM.0000000000006515<br>For education only, not individual medical advice. Follow your local protocols."
+ ]
 }

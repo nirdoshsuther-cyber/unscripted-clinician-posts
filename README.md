@@ -15,7 +15,7 @@ Slides are served to Instagram from `raw.githubusercontent.com`, so this reposit
   - `PUBLISHED` — written after publishing (contains the Instagram media id)
 - `tools/build_v2.py` — **current builder** (v2 theme): `python3 tools/build_v2.py posts/<day>/spec.json posts/<day>`
 - `tools/build.py` — old v1 builder (dark, handwritten fonts); no longer used for new posts
-- `tools/build_checklist.py` — one-page A4 checklist PDF for DM giveaways: `python3 tools/build_checklist.py checklists/<topic>.json checklists/<topic>.pdf`
+- `tools/build_checklist.py` — A4 checklist PDF for DM giveaways (classic one-pager, or multi-page clinical format with a "pages" list): `python3 tools/build_checklist.py checklists/<topic>.json checklists/<topic>.pdf`
 - `checklists/` — DM-keyword checklist PDFs
 - `content-plan.md` — engagement rules, weekly rhythm and topic calendar (**follow it**)
 - `tools/fonts/` — brand fonts (SIL Open Font License, via Fontsource). Slides are set in Permanent Marker; the un/SCRIPTED clinician lockup keeps JetBrains Mono + Inter. Every slide carries a `© <year> Dr. Nirdosh Rassani · @nirdosh_odhano` line.
