@@ -1,0 +1,54 @@
+{
+ "kicker": "Career checklist · MRCEM",
+ "title": "MRCEM: <span>a one-page study plan</span>",
+ "sections": [
+  {
+   "h": "Know the route",
+   "items": [
+    "Sit them <b>in order: Primary → SBA → OSCE.</b> You can't apply for the next until you pass the one before",
+    "<b>Primary:</b> 180 single-best-answer questions in 3 hours. Basic science, mapped to the EM 2021 curriculum",
+    "<b>SBA:</b> 180 questions in two 2-hour papers, with a break between",
+    "<b>OSCE:</b> 16 stations of 8 minutes, with 1 minute reading time between stations",
+    "Up to <b>6 attempts</b> per exam. Check dates, fees and regulations on rcem.ac.uk before you plan"
+   ]
+  },
+  {
+   "h": "How to study",
+   "items": [
+    "<b>Questions first.</b> Self-testing beat restudying in 21 of 23 retention outcomes (BEME Guide 48)",
+    "Read only <b>what you got wrong</b>, then retest it a few days later",
+    "<b>Little and often:</b> short spaced sessions rather than weekend binges",
+    "Flashcard apps probably help, but the evidence is mostly observational. <b>Consistency beats the app</b>",
+    "Tie each topic to a patient: <b>learn the drug you just gave</b>"
+   ]
+  },
+  {
+   "h": "Weekly rhythm (adapt to your rota)",
+   "items": [
+    "<b>Most days:</b> a short block of timed questions, then review the wrong answers",
+    "<b>Once a week:</b> revisit last week's weak topics",
+    "<b>Every 2-3 weeks:</b> a full timed mock to build exam stamina",
+    "After nights: <b>sleep first.</b> A light review session beats a tired cram"
+   ]
+  },
+  {
+   "h": "The OSCE",
+   "items": [
+    "<b>Practise out loud</b> with a timer and a colleague. 8 minutes goes fast",
+    "Rotate roles: candidate, examiner, patient",
+    "Centres are few and places limited. <b>Training abroad? Budget travel and visa early</b>",
+    "The theory exams run at test centres in many countries. Book early"
+   ]
+  },
+  {
+   "h": "Before exam day",
+   "items": [
+    "Read the <b>current candidate regulations</b> and ID requirements on rcem.ac.uk",
+    "Note the application window: it opens and closes at set UK times, with <b>no late applications</b>",
+    "Final week: <b>light review and sleep</b>, not new topics"
+   ],
+   "wide": true
+  }
+ ],
+ "refs": "Green ML et al. Test-enhanced learning in health professions education (BEME Guide 48). Med Teach 2018;40(4):337-350. doi:10.1080/0142159X.2018.1430354 · Luu NK, Severance S. Cureus 2026;18(9):e116147. doi:10.7759/cureus.116147 · Royal College of Emergency Medicine, MRCEM examination pages, rcem.ac.uk (accessed 11 Dec 2026)<br>For education only. Exam details change: always check rcem.ac.uk."
+}
