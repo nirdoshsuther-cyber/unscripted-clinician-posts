@@ -1,0 +1,23 @@
+Road traffic crash. BP 80/50. FAST positive. Where does this patient go next: CT, theatre, fluids or watch?
+
+Haemorrhagic shock with a positive FAST: the bleeding decides, not the scanner 👇
+
+▸ THE ANSWER. Shock plus a suspected source means an immediate bleeding-control procedure (European trauma guideline 2023, Grade 1B). CT is for patients who can wait.
+▸ ON THE WAY. Tranexamic acid within 3 h of injury: 1 g over 10 min, then 1 g over 8 h. Systolic target 80–90 mmHg until bleeding stops (MAP ≥ 80 with severe head injury). Blood, not saline: plasma to red cells at least 1:2. Warm, binder if the pelvis could be broken.
+▸ FAST. Specificity 96%, sensitivity 74% (Cochrane 2018). A positive scan rules in; a negative one rules out nothing in shock.
+▸ PITFALLS. The 2-litre crystalloid reflex. A normal first Hb. Citrate-driven low calcium: correct with calcium chloride.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+Our adjuncts are weaker than our protocols. PATCH-Trauma (NEJM 2023): prehospital TXA did not improve 6-month recovery (53.7% vs 53.5%), though 28-day deaths were lower. CRYOSTAT-2 (JAMA 2023): early cryoprecipitate, no mortality benefit. Correcting calcium has no proven survival benefit.
+Bridges don't stop bleeding. UK-REBOA (JAMA 2023): 90-day death 54% vs 42% with an emergency department aortic balloon, yet the 2023 guideline still suggests it (weak). All three trials ran in high-income trauma centres.
+At the bedside: the shortest route to a surgeon wins. No theatre on site? Binder, TXA, blood, and phone the receiving surgeon. Skip the CT detour.
+
+Where did your patient go? Comment A, B, C or D 👇
+
+Send this to your residents' group.
+
+Refs: European trauma bleeding guideline, Crit Care 2023; Stengel, Cochrane 2018; PATCH-Trauma, NEJM 2023; CRYOSTAT-2, JAMA 2023; UK-REBOA, JAMA 2023. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#TraumaCare #FAST #EmergencyMedicine #CriticalCare #FOAMed #MedEd #TheUnscriptedClinician
