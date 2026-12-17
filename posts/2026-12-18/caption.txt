@@ -1,0 +1,23 @@
+Your patient collapses. The resus team is 10 minutes away. In-hospital cardiac arrest: what you do in the first 10 minutes of CPR decides the outcome 👇
+
+▸ MINUTE 0–1. Unresponsive and not breathing normally = cardiac arrest. Gasping is not breathing: agonal breaths occur in 30–60% of arrests. Shout, call, note the time, start compressions on the bed.
+▸ MINUTE 1–3. 100–120 a minute, 5–6 cm deep, full recoil. Pads on while compressions continue. Shockable rhythm? Shock now (aim under 3 min in hospital), pause under 5 s, straight back on the chest. A shock delayed beyond 2 min: survival 22.2% vs 39.3% (NEJM 2008, observational).
+▸ MINUTE 3–10. Rhythm check every 2 min. Non-shockable: adrenaline 1 mg IV as soon as possible. Shockable: adrenaline and amiodarone 300 mg after the 3rd shock. IV first, IO if two attempts fail. Bag-mask 30:2.
+▸ PITFALLS. Calling gasping "breathing". Delaying the shock for a line or a tube. Routine calcium, bicarbonate or steroids.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+Drugs and lines move ROSC, not survival. VAM-IHCA (JAMA 2021): vasopressin plus steroid raised ROSC 42% vs 33%, 30-day survival 9.7% vs 12%. PARAMEDIC-3 and IVIO (NEJM 2025): IO-first was no better than IV-first.
+Our algorithms were written elsewhere. DOSE-VF (NEJM 2022, out of hospital, stopped early): survival 30.4% double sequential, 21.7% vector change, 13.3% standard. BASIC-IHCA (Circulation 2026, 17,602 in-hospital arrests in a middle-income country): CPR within 1 min in 95.9%, survival 9.1%, only 13.5% shockable.
+At the bedside: most arrests won't be shockable. Early adrenaline, hunt the cause, and know where your ward's defibrillator is today.
+
+RESUS READY is coming. Which city should we bring it to? Comment one word 👇
+
+DM me RESUS for the 1-page "first 10 minutes" checklist.
+
+Send this to your residents' group.
+
+Refs: ERC Guidelines 2025 (ALS, BLS); Chan, NEJM 2008; VAM-IHCA, JAMA 2021; PARAMEDIC-3 and IVIO, NEJM 2025; DOSE-VF, NEJM 2022; BASIC-IHCA, Circulation 2026. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#CardiacArrest #CPR #Resuscitation #EmergencyMedicine #FOAMed #MedEd #TheUnscriptedClinician
