@@ -1,0 +1,22 @@
+Two years old. Heart rate 190. Blood pressure normal. "He's stable." Paediatric resuscitation myth: children are just small adults. They are not 👇
+
+▸ SHOCK. Children compensate: fast heart, cool peripheries, weak pulses, agitation, normal BP. Hypotension is "a very late sign" (ERC 2025).
+▸ BREATHING. A tiring child looks calmer: slowing breaths, less effort, grunting, silent chest, drowsy. Falling heart rate + hypoxia = pre-arrest. Oxygenate and ventilate first; still bradycardic with poor perfusion? Start compressions.
+▸ ARREST. Mostly hypoxia and shock. In hospital only about 10% are shockable. 5 rescue breaths, 15:2, adrenaline 10 µg/kg (max 1 mg) as soon as possible, shock 4 J/kg.
+▸ PITFALLS. Trusting a normal BP. Atropine instead of oxygen. Doses by mental arithmetic. Check glucose.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+Much of the algorithm is expert opinion: ERC 2025 keeps 15:2 "in the absence of any evidence on outcomes"; no studies on ventilation rates with a tube.
+We're worse with children: in a 2023 simulation study, not one paediatric shockable scenario was done without errors; non-shockable 12.8% vs 69.2% in adults.
+Weight tools are shaky: a 2026 meta-analysis found habitus-corrected tapes beat Broselow (OR 2.48), age formulas were within 10% less than half the time, with no patient-outcome data.
+At the bedside: no special tape? Caregiver's weight, then a printed dose chart on the trolley.
+
+What's the one sign in a child you never ignore? Comment one word 👇
+
+Send this to your residents' group.
+
+Refs: ERC Guidelines 2025 Paediatric Life Support; Morgan, JAMA Pediatr 2021; Hansen, JAMA Netw Open 2023; Tijssen, Pediatrics 2026; Wells, CEEM 2024. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#PaediatricEmergency #PALS #Resuscitation #EmergencyMedicine #FOAMed #MedEd #TheUnscriptedClinician
