@@ -1,0 +1,23 @@
+Paracetamol overdose: twenty tablets three hours ago, smiling, "I feel completely fine." Looking well proves nothing. The liver injury shows up later 👇
+
+▸ WHY. Paracetamol makes a toxic metabolite (NAPQI). Glutathione mops it up until it runs out. Acetylcysteine restores glutathione and works best before injury shows.
+▸ THE WINDOW. Acetylcysteine within 8 h was protective whatever the level: hepatotoxicity 6.1% if started under 10 h vs 26.4% at 10–24 h (NEJM 1988). Known time, under 8 h: level at 4 h, treat above the line (150 mg/L US/Canada/Australia, 100 mg/L UK). Level not back by 8 h, unknown time or staggered doses: start now.
+▸ TREAT. Two-bag acetylcysteine 200 mg/kg over 4 h, then 100 mg/kg over 16 h. Charcoal if early. ≥30 g or ≥500 mg/kg: higher dose, call toxicology.
+▸ PITFALLS. Levels before 4 h. The nomogram for staggered doses. Stopping for good over vomiting or flushing (mostly rate-related, not allergy).
+
+UNSCRIPTED CLINICIAN CRITIQUE
+The 21-hour regimen makes people sick: SNAP (Lancet 2014) cut vomiting and severe reactions (5 vs 31); a 2025 meta-analysis found two-bag regimens no worse for the liver (OR 0.88) with far fewer reactions (OR 0.24), mostly observational data.
+Fomepizole: cut NAPQI 60–70% in volunteers, but no outcome difference in a 2026 cohort of 391 high-risk overdoses.
+No level in your lab? A reported dose >150 mg/kg caught only 82.6% of toxic levels (2022). With no level, treat on the history with a low threshold.
+
+Start acetylcysteine now, or wait for the 4-hour level? Comment A or B 👇
+
+DM me NAC for the 1-page paracetamol checklist.
+
+Send this to your residents' group.
+
+Refs: Chiew, MJA 2020; Dart, JAMA Netw Open 2023; Smilkstein, NEJM 1988; Bateman, Lancet 2014; Nakatsu, Clin Toxicol 2025; Anand, CPT 2026; Gartner, AJEM 2026; Jeong 2022; Lim 2025. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#Toxicology #ParacetamolOverdose #Acetaminophen #EmergencyMedicine #FOAMed #GlobalHealth #TheUnscriptedClinician
