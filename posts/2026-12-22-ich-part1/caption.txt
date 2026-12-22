@@ -1,0 +1,24 @@
+Intracerebral haemorrhage (ICH): the CT shows blood, and the room slows down. The 2026 AHA/ASA guideline says it should speed up. Part 1: Code ICH 👇
+
+62, on warfarin, BP 210/110, GCS 12, lobar bleed of 45 mL. (Fictional case.)
+
+▸ CODE ICH. CT ≤25 min. First BP drug, anticoagulant reversal and neurosurgery call ≤60 min.
+▸ BLOOD PRESSURE. Systolic 130–140, within 1 hour for most. Slower if systolic >220, onset >6 h, haematoma >30 mL or CKD.
+▸ REVERSAL. Don't wait for the INR. Warfarin with INR ≥2: 4-factor PCC plus vitamin K 10 mg IV. No platelets for aspirin unless emergency surgery is planned.
+▸ SURGERY. Lobar, 30–80 mL, GCS 5–14, under 80, independent before? Call early.
+▸ PROGNOSIS. Full care for at least 48 h before any new DNAR, unless limits were already documented.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+The bundle has trial evidence (INTERACT3, OR 0.86, mostly in low- and middle-income countries). The exact minutes rest on expert opinion.
+Surgery is now Class 1 for selected lobar bleeds, but leans on one trial (ENRICH). Deep bleeds: no clear functional gain.
+Lowering BP before CT helped bleeds (OR 0.75) and harmed ischaemic strokes (OR 1.30) in INTERACT4. CT first.
+
+How fast would you lower his BP: A within 1 hour, or B over more than 1 hour? Comment A or B 👇
+
+Send this to your residents' group. Full write-up on my Substack, Beyond the Algorithm.
+
+Refs: Ziai, Stroke 2026; Ma, Lancet 2023; Pradilla, Li and Connolly, NEJM 2024. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#Stroke #IntracerebralHaemorrhage #ICH #Neurology #Neurosurgery #NeurocriticalCare #EmergencyMedicine #EmergencyPhysician #CriticalCare #FOAMed #FOAMcc #MedEd #MedStudent #DoctorsOfInstagram #GlobalHealth #TheUnscriptedClinician
