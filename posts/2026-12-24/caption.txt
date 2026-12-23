@@ -1,0 +1,22 @@
+Pulmonary embolism with shock: BP 78/50, a huge right ventricle on bedside echo, and the CT is 40 minutes away. Do you wait, or thrombolyse now?
+
+High-risk PE: the right ventricle decides, not the scanner 👇
+
+▸ THE ANSWER. Too unstable for CT? Bedside echo, exclude other causes, unfractionated heparin, then systemic thrombolysis: first-line reperfusion in international guidelines. In-hospital death 22–32%, yet only about 1 in 3 eligible patients get lysed.
+▸ THE DRUG. Alteplase 100 mg over 2 h (faster in peri-arrest). Tenecteplase 30–50 mg weight-based bolus. Only streptokinase on the shelf? The one RCT in shock used 1.5 million IU over 1 h. In life-threatening PE most contraindications are relative (ESC).
+▸ PROTECT THE RV. Fluid 250–500 mL at most. Noradrenaline first. High-flow nasal oxygen; avoid intubation if you can, and have a pressor running if you can't.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+First-line therapy built on 8 patients: streptokinase vs heparin in shock (1995), 4 of 4 lysed survived, 4 of 4 on heparin died. No RCT in shock since. FLAME (2023, observational): usual care, mostly lysis, in-hospital death 29.5%. A 2023 network meta-analysis favoured catheter over systemic lysis (death OR 0.43), largely observational.
+Not shocked yet? The 2026 trials split. PEITHO-3 (Lancet): half-dose alteplase, 4% vs 5%, not significant, more severe bleeding. HI-PEITHO (NEJM): catheter lysis, 4.0% vs 10.3%, industry-funded, needs a cath lab.
+At the bedside: no cath lab? Lyse the shocked patient now, and never delay it for a transfer.
+
+What would you do? Comment A, B, C or D 👇
+
+Send this to your residents' group.
+
+Refs: Rouleau, AJEM 2024; ESC 2019; AHA/ACC 2026; Hunsicker, Crit Care 2026; Jerjes-Sanchez 1995; FLAME 2023; Planer, CMAJ 2023; PEITHO-3, Lancet 2026; HI-PEITHO, NEJM 2026. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#PulmonaryEmbolism #Thrombolysis #EmergencyMedicine #CriticalCare #FOAMed #MedEd #TheUnscriptedClinician
