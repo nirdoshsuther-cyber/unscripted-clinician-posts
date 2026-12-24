@@ -1,0 +1,22 @@
+Anaphylaxis: swollen lips, wheeze, BP 85/50, and the nurse hands you chlorphenamine. The mistake I see most is antihistamine and hydrocortisone first, IM adrenaline late 👇
+
+▸ FIRST. Adrenaline IM into the anterolateral thigh: adult 0.5 mg (0.5 mL of 1 mg/mL). Child: over 12 y 500 µg (300 if small), 6–12 y 300 µg, 6 mo–6 y 150 µg, under 6 mo 100–150 µg. Repeat every 5 min.
+▸ REFRACTORY. Still sick after two doses? Crystalloid bolus, expert help for a low-dose IV adrenaline infusion, a third IM dose while it's set up. No infusion pump or ICU? IM every 5 min and transfer early.
+▸ PITFALLS. Most auto-injectors give 300 µg (adults need 500). 1 mg/mL is for IM only. Sedating antihistamines mimic deterioration.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+Adrenaline-first rests on observational data (EAACI: mostly very low-level evidence), yet only 2.2% fail to respond to two doses. Antihistamines have no RCT and were linked to biphasic reactions (OR 1.52), probably by delaying adrenaline.
+Steroids don't reliably prevent biphasic reactions (JTF 2020). In C-CARE (5,364 reactions) prehospital steroids went with more admissions (aOR 1.23, observational). One children's hospital cut steroids from 72.6% to 32.4% and admissions fell from 28.5% to 11.2%, with stable revisits.
+Biphasic reactions run about 4%; more than one adrenaline dose raises the risk. Auto-injectors are scarce or unaffordable in many countries (WAO 2020): no pen at home or far from care means no early discharge.
+
+What goes in first? Comment A, B, C or D 👇
+
+DM me ADRENALINE for the 1-page anaphylaxis checklist.
+
+Send this to your residents' group.
+
+Refs: RCUK, Resuscitation 2021; WAO 2020; EAACI 2021; JTF 2020; Dribin 2026; Delli Colli 2023; Gaffney, Pediatrics 2022; Miles 2021; Shang 2026. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#Anaphylaxis #Adrenaline #EmergencyMedicine #FOAMed #MedEd #GlobalHealth #TheUnscriptedClinician
