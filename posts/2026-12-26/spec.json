@@ -1,0 +1,33 @@
+{
+ "slides": [
+  {
+   "theme": "dark",
+   "html": "<p class='kicker'>Career · Leadership</p>\n<h1 style='font-size:80px;line-height:1.04'>Arrest call.<br>Everyone turns to you.<br><span class='hl'>You're leading.</span></h1>\n<p style='font-size:40px;margin-top:10px'>4 habits for your <span class='b'>first resus as team leader.</span></p>\n<p style='font-size:32px;margin-top:26px'>When you lead: hands on or hands off?<br>Comment <span class='hl b'>ON or OFF.</span></p>\n<p class='hl' style='font-size:34px;font-weight:600;margin-top:30px'>Swipe&nbsp;→</p>"
+  },
+  {
+   "theme": "light",
+   "html": "<p class='kicker'>1 · Brief before they arrive</p><h2>Two minutes.<br><span class='hl'>Names, roles, plan.</span></h2><ul style='font-size:36px'><li>Say the <span class='b'>\"what if\"</span> out loud.</li><li>A 4-minute briefing aligned priorities and raised leadership scores <span class='b'>(simulation, 2016).</span></li></ul>"
+  },
+  {
+   "theme": "light",
+   "html": "<p class='kicker'>2 · Step back</p><h2>Hands off the patient.<br><span class='hl'>Eyes on the room.</span></h2><ul style='font-size:36px'><li>Small team? Lead from where you stand, <span class='b'>step back once help arrives.</span></li></ul>"
+  },
+  {
+   "theme": "light",
+   "html": "<p class='kicker'>3 · Talk in loops</p><h2>Name. Task.<br><span class='hl'>Read it back.</span></h2><ul style='font-size:35px'><li>Closed-loop orders were done <span class='b'>3.6× faster</span> in 89 trauma calls (2018).</li><li>Every few minutes: <span class='b'>summarise, then ask \"what have I missed?\"</span></li></ul>"
+  },
+  {
+   "theme": "light",
+   "html": "<p class='kicker'>4 · Debrief, even for 5 minutes</p><h2>What went well?<br><span class='hl'>What do we change?</span></h2><ul style='font-size:35px'><li>After arrests, debriefing raised compression fraction <span class='b'>6.8 points</span> and ROSC <span class='b'>(OR 1.46).</span></li><li>No proven survival benefit (meta-analysis, 2013).</li></ul>"
+  },
+  {
+   "theme": "light",
+   "html": "<p class='kicker'>The unscripted take</p><h2>Good habits.<br><span class='hl'>Thin evidence.</span></h2><ul style='font-size:34px'><li>Hands-off leaders gave more instructions <span class='b'>(28 vs 23)</span>, but CPR quality didn't change (RCT, 2023).</li><li>Leadership training and survival: <span class='b'>very low certainty</span> (ILCOR, 2021).</li></ul>"
+  },
+  {
+   "theme": "dark",
+   "html": "<p class='kicker'>Bottom line</p><h2 style='font-size:60px'>Brief. Step back. Close the loop. <span class='hl'>Debrief.</span></h2>\n<div class='cta'><p style='font-family:IT;font-weight:800;font-size:40px;line-height:1.15'>When you lead: hands on or hands off?<br>Comment ON or OFF.</p>\n<p style='font-size:27px;margin-top:12px;opacity:.95'>Send this to your residents' group.</p></div>\n<p class='small' style='margin-top:22px;font-size:17px;line-height:1.36'>Steinemann S, et al. Trauma team discord and the role of briefing. J Trauma Acute Care Surg 2016;81(1):184-189. doi:10.1097/TA.0000000000001024 · Kern P, et al. Effects of team leaders' position in CPR teams. Medicine (Baltimore) 2023;102(27):e34235. doi:10.1097/MD.0000000000034235 · El-Shafy IA, et al. Closed-loop communication improves task completion in pediatric trauma resuscitation. J Surg Educ 2018;75(1):58-64. doi:10.1016/j.jsurg.2017.06.025 · Couper K, et al. Debriefing to improve outcomes from critical illness. Intensive Care Med 2013;39(9):1513-1523. doi:10.1007/s00134-013-2951-7 · Kuzovlev A, et al. Team and leadership training of ALS providers: a systematic review. Resuscitation 2021;160:126-139. doi:10.1016/j.resuscitation.2021.01.020<br>For education only, not individual medical advice. Follow your local protocols.</p>"
+  }
+ ],
+ "caption": "Arrest call. Everyone turns to you. Leading your first resuscitation as team leader is a skill, not a personality trait. 4 habits that help 👇\n\n▸ BRIEF BEFORE THEY ARRIVE. Two minutes: names, roles, the plan and the \"what if\". In a simulation study (2016), a 4-minute physician-led briefing aligned the team's priorities and raised leadership scores.\n▸ STEP BACK. Hands off the patient, eyes on the room. Small team or the only doctor on? Lead from where you stand, and step back as soon as help arrives.\n▸ TALK IN LOOPS. Name, task, read it back. In 89 video-recorded paediatric trauma calls, closed-loop orders were completed 3.6 times faster, yet only 26% of orders were closed-loop (2018). Every few minutes, summarise out loud and ask \"what have I missed?\"\n▸ DEBRIEF, EVEN FOR 5 MINUTES. After cardiac arrests, debriefing raised chest-compression fraction (6.8 points) and ROSC (OR 1.46), with no proven effect on survival to discharge (meta-analysis, 2013).\n\nTHE UNSCRIPTED TAKE\nMost of this evidence is simulation or single-centre observation. In a 2023 randomised simulation, hands-off leaders gave more leadership statements (28 vs 23), but their teams' CPR quality didn't change. ILCOR (2021) rated the link between leadership training and survival as very low certainty. Cheap, safe habits, worth practising, but not magic.\n\nWhen you lead: hands on or hands off? Comment ON or OFF 👇\n\nSend this to your residents' group.\n\nRefs: Steinemann, J Trauma Acute Care Surg 2016; Kern, Medicine 2023; El-Shafy, J Surg Educ 2018; Couper, Intensive Care Med 2013; Kuzovlev, Resuscitation 2021. Full citations on the last slide.\n\nFor education only, not individual medical advice.\n\n#Leadership #Resuscitation #EmergencyMedicine #CrisisResourceManagement #MedEd #FOAMed #TheUnscriptedClinician"
+}
