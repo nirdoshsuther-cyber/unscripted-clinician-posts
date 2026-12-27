@@ -1,0 +1,21 @@
+Thunderclap headache, worst of her life. Alert, no deficit, CT reported normal at 4 hours. Does she still need a lumbar puncture? Subarachnoid haemorrhage myth: every normal CT needs an LP 👇
+
+▸ UNDER 6 HOURS. In Perry's cohort all 121 bleeds scanned within 6 h were seen on CT. Meta-analysis: sensitivity 98.7%, under 1.5 per 1,000 missed. AHA/ASA 2023: a normal CT within 6 h is "likely sufficient to exclude" aneurysmal SAH.
+▸ FINE PRINT. Alert, no new deficit, headache peaked within 1 h, timed from onset to scan, modern scanner, expert reader. Not for neck pain alone, syncope or seizure.
+▸ AFTER 6 HOURS. CT sensitivity 90% or lower. LP with spectrophotometry: sensitivity 100%, specificity 95%. CTA is an alternative, but it finds aneurysms, not blood.
+▸ PITFALLS. Ottawa SAH rule specificity only about 24%. Severe anaemia. Xanthochromia called by eye.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+"100%" was one cohort: pooled sensitivity is 98.7% with expert reporting, and in the Ottawa implementation study the 6-hour rule was 95.5% (misses included a misread and a profoundly anaemic patient).
+LP by eye detected only 73% of bleeds vs 100% with spectrophotometry (small study, 15 bleeds). No study has compared CTA with LP head-to-head.
+In resource-limited settings, a CT delayed past 6 h or read without an expert takes the 6-hour rule off the table. No spectrophotometry and high suspicion? A clear LP by eye isn't the end: discuss CTA or neurosurgery.
+
+CT clear at 4 hours. LP? Comment A, B or C 👇
+
+Send this to your residents' group.
+
+Refs: AHA/ASA aSAH guideline 2023; Perry, BMJ 2011; Dubosh, Stroke 2016; Walton, EMJ 2022; Perry, Stroke 2020; Vincent, EMJ 2022; Sjulstad, Headache 2025. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#SubarachnoidHaemorrhage #Headache #EmergencyMedicine #FOAMed #MedEd #GlobalHealth #TheUnscriptedClinician
