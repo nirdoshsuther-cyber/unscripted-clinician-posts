@@ -7,7 +7,7 @@ Tricyclic (amitriptyline) overdose: drowsy, pupils wide, heart rate 130, QRS 140
 
 UNSCRIPTED CLINICIAN CRITIQUE
 Bicarbonate has no RCT in poisoned patients. US poison-centre directors now start at a median QRS of 120 ms (100 in 1997), and tricyclics caused only 17.6% of drug-induced wide QRS in 2022: check the real drug.
-Lipid emulsion: a 2026 systematic review found 42 case reports, hypotension resolved in 14/17 but QRS in only 6/14. Last-line rescue with expert advice.
+Lipid emulsion: a 2026 systematic review found 42 cases, all from case reports or series: hypotension resolved in 14/17 but QRS in only 6/14. Last-line rescue with expert advice.
 A simulation RCT found a checklist raised adherence from 62.5% to 87.5% (simulation only).
 
 QRS 140, BP 85/50. First drug? Comment A, B or C 👇
