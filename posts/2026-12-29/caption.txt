@@ -1,0 +1,22 @@
+Tricyclic (amitriptyline) overdose: drowsy, pupils wide, heart rate 130, QRS 140 ms. The ECG tells you how much danger she is in, and the first drug is sodium bicarbonate 👇
+
+▸ WHY. Tricyclics block fast sodium channels (wide QRS, arrhythmias, shock), muscarinic receptors (tachycardia, wide pupils), alpha-1 (hypotension) and cause seizures.
+▸ THE ECG. QRS ≥100 ms: seizures 34%, ventricular arrhythmias 14%; arrhythmias only at ≥160 ms; drug levels didn't predict (NEJM 1985). Terminal R in aVR ≥3 mm: OR 6.9 (1995).
+▸ TREAT. Sodium bicarbonate 8.4%, 1–2 mmol/kg bolus for seizures, shock, arrhythmia or wide QRS; repeat if unstable; target pH 7.45–7.55, ceiling about 6 mmol/kg. Intubated? Hyperventilate to PCO₂ 30–35 mmHg. No blood gas? Bolus for instability, recheck the ECG.
+▸ PITFALLS. Seizures come early (28 of 30 within 1.5 h). Avoid physostigmine with a wide QRS. Dose to pH, not to a QRS under 100. Bupropion responds poorly.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+Bicarbonate has no RCT in poisoned patients. US poison-centre directors now start at a median QRS of 120 ms (100 in 1997), and tricyclics caused only 17.6% of drug-induced wide QRS in 2022: check the real drug.
+Lipid emulsion: a 2026 systematic review found 42 case reports, hypotension resolved in 14/17 but QRS in only 6/14. Last-line rescue with expert advice.
+A simulation RCT found a checklist raised adherence from 62.5% to 87.5% (simulation only).
+
+QRS 140, BP 85/50. First drug? Comment A, B or C 👇
+
+DM me TCA for the 1-page checklist.
+Send this to your residents' group.
+
+Refs: Boehnert, NEJM 1985; Liebelt, Ann Emerg Med 1995; Chan, Clin Toxicol 2024; Ellison, AJEM 1989; Arens, J Med Toxicol 2019; Bruccoleri, J Med Toxicol 2016; Simpson, Clin Toxicol 2026; Tang, Clin Toxicol 2024; Sajedi, J Res Pharm Pract 2026; van der Capellen, BMC Emerg Med 2026. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#Toxicology #Overdose #EmergencyMedicine #FOAMed #MedEd #GlobalHealth #TheUnscriptedClinician
