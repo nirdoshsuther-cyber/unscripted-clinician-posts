@@ -1,0 +1,20 @@
+Status epilepticus: still fitting after two doses of midazolam. Which second-line drug: levetiracetam, fosphenytoin or valproate? 👇
+
+▸ STEP ONE. Was the benzodiazepine a full dose? Midazolam 10 mg IM (over 40 kg; 5 mg for 13–40 kg) or lorazepam 0.1 mg/kg IV (max 4 mg), repeated once. IM midazolam beat IV lorazepam before hospital, 73.4% vs 63.4% (RAMPART).
+▸ ANSWER: D. In ESETT, seizures stopped with better alertness at 60 min in 47% (levetiracetam), 45% (fosphenytoin) and 46% (valproate), the same in children, adults and older adults. Pick the one you can give fastest.
+▸ DOSES. Levetiracetam 60 mg/kg (max 4,500 mg), valproate 40 mg/kg (max 3,000 mg; many avoid under age 3 and in pregnancy), fosphenytoin 20 mg PE/kg (max 1,500 mg PE). If none is on the shelf: phenobarbital 20 mg/kg, watching breathing and BP.
+▸ PITFALLS. Repeating benzodiazepines instead of moving on. Missing mimics (10% psychogenic in ESETT). Half won't stop: get the anaesthetic, airway and EEG ready.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+Step one is where we fail. In ESETT, 76% of first midazolam and 81% of first lorazepam doses were below guideline. One 2026 study linked underdosing to more escalation (69.3% vs 41.2%) without fewer adverse events; another (2025) found no difference. All observational.
+ESETT left out phenobarbital. A 2024 network meta-analysis ranked it first, at very low certainty. In resource-limited settings, mortality reaches 42.6%. Ketamine plus midazolam looked strong in one paediatric trial (76% vs 21% at 5 min): promising, not yet standard.
+
+Still fitting after two doses. Next drug? Comment A, B, C or D 👇
+
+Send this to your residents' group.
+
+Refs: Kapur, NEJM 2019; Chamberlain, Lancet 2020; Silbergleit, NEJM 2012; Sathe, Epilepsia 2021; Zehtabchi, AEM 2026; O'Keefe, AJEM 2026; Schrader, Epilepsy Res 2025; Kishihara, AJEM 2024; Brigo, Epilepsy Behav 2019; Soni, Neurology 2025; Othman, Pediatr Neurol 2025; Messahel, OAEM 2022. Full citations on the last slide.
+
+For education only, not individual medical advice.
+
+#StatusEpilepticus #Neurology #EmergencyMedicine #FOAMed #MedEd #GlobalHealth #TheUnscriptedClinician
