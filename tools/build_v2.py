@@ -6,6 +6,8 @@ spec.json: {"slides": [ {"theme": "cover-photo"|"cover-split"|"dark"|"light", "h
 - "cover-split": hook on a navy panel left, portrait panel right
 - "dark":  navy slide (use for the final call-to-action)
 - "light": warm paper slide (use for the teaching slides)
+- "journal": notebook-grid paper (light colours) for reflective / behind-the-scenes posts; pairs with
+  .polaroid (white frame, add style='--r:-3deg' to tilt) + .tape, .cap (handwritten caption), .year (big numeral)
 Every slide gets the footer: round headshot, name, logo, page counter.
 
 Classes: kicker, h1, h2, p, ul/li, .hl (coral), .tl (teal), .b (bold ink), .card, .opt (answer option with
@@ -102,6 +104,13 @@ li:before{{content:'';position:absolute;left:0;top:22px;width:30px;height:4px;bo
 .pg{{margin-left:26px;font-family:'JB';font-size:20px;opacity:.55}}
 .ecg{{position:absolute;left:0;right:0;bottom:150px}}
 .cr{{position:absolute;left:84px;right:84px;bottom:18px;display:flex;justify-content:flex-end;font-family:'JB';font-weight:500;font-size:16px;letter-spacing:.07em}}
+.journal{{background:linear-gradient(rgba(14,143,128,.07) 2px,transparent 2px) 0 0/100% 54px,linear-gradient(90deg,rgba(14,143,128,.07) 2px,transparent 2px) 0 0/54px 100%,{PAPER}}}
+.journal:before{{content:'';position:absolute;left:52px;top:0;bottom:0;width:3px;background:rgba(217,71,47,.25)}}
+.polaroid{{position:relative;align-self:center;background:#fff;padding:22px 22px 0;border-radius:6px;box-shadow:0 18px 40px rgba(13,27,42,.18),0 2px 6px rgba(13,27,42,.12);transform:rotate(var(--r,-2deg));margin:0 0 46px}}
+.polaroid svg,.polaroid img{{display:block;border-radius:2px}}
+.polaroid .cap{{font-family:'IT';font-size:32px;color:{INK};text-align:center;padding:18px 0 20px}}
+.tape{{position:absolute;top:-22px;left:50%;width:170px;height:44px;margin-left:-85px;background:rgba(79,216,196,.55);transform:rotate(3deg);box-shadow:0 2px 4px rgba(0,0,0,.08)}}
+.year{{font-family:'IT';font-weight:800;font-size:260px;line-height:.9;letter-spacing:-.03em;margin:0}}
 .light .cr{{color:#9AA1AC}} .dark .cr,.cover-photo .cr,.cover-split .cr{{color:rgba(255,255,255,.38)}}
 
 """
@@ -120,6 +129,7 @@ def page(slide, i, n):
         slide = {"theme": "light", "html": slide}
     t = slide.get("theme", "light")
     cover = t.startswith("cover")
+    cls = "light journal" if t == "journal" else t
     extra = "<div class='pic'></div>" if t == "cover-split" else ""
     foot = (f"<div class='foot'><div class='ava'></div><div class='nm'><b>Dr. Nirdosh Rassani</b><span>Emergency Medicine Consultant</span></div>"
             f"<div class='logo'><span class='u'>un/</span><span class='x'>SCRIPTED</span><span class='c'>clinician</span></div>"
@@ -128,7 +138,7 @@ def page(slide, i, n):
         foot = ""  # the portrait carries the cover; name sits in the html
     cr = f"<div class='cr'>{COPYRIGHT}</div>"
     return (f"<!doctype html><html><head><meta charset='utf-8'><style>{FONT_CSS}{CSS}</style></head><body>"
-            f"<div class='s {t}'>{extra}<div class='in'>{slide['html']}</div>{'' if cover else ecg(t)}{foot}{cr}</div></body></html>")
+            f"<div class='s {cls}'>{extra}<div class='in'>{slide['html']}</div>{'' if cover else ecg('light' if t == 'journal' else t)}{foot}{cr}</div></body></html>")
 
 
 def main():
