@@ -6,7 +6,7 @@ Status epilepticus: still fitting after two doses of midazolam. Which second-lin
 ▸ PITFALLS. Repeating benzodiazepines instead of moving on. Missing mimics (10% psychogenic in ESETT). Half won't stop: get the anaesthetic, airway and EEG ready.
 
 UNSCRIPTED CLINICIAN CRITIQUE
-Step one is where we fail. In ESETT, 76% of first midazolam and 81% of first lorazepam doses were below guideline. One 2026 study linked underdosing to more escalation (69.3% vs 41.2%) without fewer adverse events; another (2025) found no difference. All observational.
+Step one is where we fail. In ESETT, 76% of first midazolam and 81% of first lorazepam doses were below guideline. One 2026 study linked underdosing to more escalation (69.3% vs 41.2%), with no fewer adverse events; another (2025) found no difference. All observational.
 ESETT left out phenobarbital. A 2024 network meta-analysis ranked it first, at very low certainty. In resource-limited settings, mortality reaches 42.6%. Ketamine plus midazolam looked strong in one paediatric trial (76% vs 21% at 5 min): promising, not yet standard.
 
 Still fitting after two doses. Next drug? Comment A, B, C or D 👇
