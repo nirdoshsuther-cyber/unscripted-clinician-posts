@@ -1,0 +1,21 @@
+DKA: glucose 32 mmol/L, pH 7.05, insulin running, potassium not back yet. The DKA mistake I see most: insulin before anyone knows the potassium 👇
+
+▸ POTASSIUM FIRST. Body potassium is down 3–6 mmol/kg even when the level looks normal or high; insulin drives it into cells. K under 3.5 (5–10% on arrival): give potassium 10 mmol/h and hold insulin until it is above 3.5. K 3.5–5.0: 20–30 mmol per litre of fluid, aim for 4–5. K over 5.0: none yet, recheck 2 h after insulin starts.
+▸ FIRST HOURS (adults). Crystalloid 500–1000 mL/h for 2–4 h (slower if older, pregnant, heart or kidney disease). Fixed-rate insulin 0.1 U/kg/h. Glucose under 13.9 mmol/L (250 mg/dL): add 5–10% dextrose, insulin 0.05 U/kg/h, and keep going until ketones are under 0.6 and pH ≥7.3 or bicarbonate ≥18.
+▸ PITFALLS. SGLT2 inhibitors cause DKA with near-normal glucose. Normal glucose is not resolution. No routine bicarbonate (consider only if pH under 7.0). Basal insulin 1–2 h before the drip stops. Children: paediatric protocol.
+
+UNSCRIPTED CLINICIAN CRITIQUE
+Saline vs balanced fluid splits: a SMART/SALT-ED subgroup (172 adults) resolved in 13.0 vs 16.9 h with balanced fluid, and a 2022 meta-analysis (8 RCTs) found saline about 3.5 h slower, but a 2024 meta-analysis (11 RCTs) found no difference. No trial shows fewer deaths. Balanced if stocked; never delay fluid for it.
+The 2024 consensus says DKA advice rests largely on consensus and opinion. Inpatient death: 0.2–1% in recent high-income data vs 23.6–41.3% in some LMIC series. A subcutaneous insulin protocol (7,989 admissions) cut ICU use (RR 0.43), no rise in deaths (observational). No pump or ICU bed? For mild–moderate DKA in an alert patient, an SC rapid-acting protocol is an option.
+
+One result before insulin starts? Comment A, B, C or D 👇
+
+DM me DKA for the 1-page checklist.
+
+Send this to your residents' group.
+
+Refs: Umpierrez (ADA/EASD/JBDS consensus) 2024; Self 2020; Alghamdi 2022; Liu 2024; Agarwal 2025; Rao 2022; ISPAD 2026. Full citations on last slide.
+
+For education only, not individual medical advice.
+
+#DKA #DiabeticKetoacidosis #EmergencyMedicine #FOAMed #MedEd #GlobalHealth #TheUnscriptedClinician
